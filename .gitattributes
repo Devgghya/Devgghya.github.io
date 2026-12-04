@@ -1,0 +1,3 @@
+# ReportLab PDFs contain no NUL bytes, so git would treat them as text and
+# rewrite line endings on Windows checkouts. Keep them byte-exact.
+*.pdf binary
