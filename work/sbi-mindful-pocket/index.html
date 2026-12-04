@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>SBI Mindful Pocket · In-Depth Case Study | Devgghya Kulshrestha</title>
-  <meta name="description" content="Turning late-night doomscrolling into compounding micro-savings: behavioral architecture and high-fidelity wireframes for SBI YONO Youth.">
+  <meta name="description" content="Turning late-night doomscrolling into compounding micro-savings: behavioral architecture, primary research (n=74) and a 17-screen interactive prototype for a hypothetical SBI YONO Youth feature.">
   <link rel="canonical" href="https://devgghya.github.io/work/sbi-mindful-pocket/">
   <link rel="icon" href="../../assets/favicon.svg">
   <meta property="og:type" content="article">
   <meta property="og:title" content="SBI Mindful Pocket · In-Depth Case Study | Devgghya Kulshrestha">
-  <meta property="og:description" content="Turning late-night doomscrolling into compounding micro-savings: behavioral architecture and high-fidelity wireframes for SBI YONO Youth.">
+  <meta property="og:description" content="Turning late-night doomscrolling into compounding micro-savings: behavioral architecture, primary research (n=74) and a 17-screen interactive prototype for a hypothetical SBI YONO Youth feature.">
   <meta property="og:url" content="https://devgghya.github.io/work/sbi-mindful-pocket/">
   <meta property="og:image" content="https://devgghya.github.io/assets/sbi_wireframes/sbi_wf_dashboard.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SBI Mindful Pocket · In-Depth Case Study | Devgghya Kulshrestha">
-  <meta name="twitter:description" content="Turning late-night doomscrolling into compounding micro-savings: behavioral architecture and high-fidelity wireframes for SBI YONO Youth.">
+  <meta name="twitter:description" content="Turning late-night doomscrolling into compounding micro-savings: behavioral architecture, primary research (n=74) and a 17-screen interactive prototype for a hypothetical SBI YONO Youth feature.">
   <meta name="twitter:image" content="https://devgghya.github.io/assets/sbi_wireframes/sbi_wf_dashboard.png">
   <link rel="stylesheet" href="../../styles.css">
   <script type="application/ld+json">
@@ -22,7 +22,7 @@
     "@context": "https://schema.org",
     "@type": "TechArticle",
     "headline": "SBI Mindful Pocket · In-Depth Case Study | Devgghya Kulshrestha",
-    "description": "Turning late-night doomscrolling into compounding micro-savings: behavioral architecture and high-fidelity wireframes for SBI YONO Youth.",
+    "description": "Turning late-night doomscrolling into compounding micro-savings: behavioral architecture, primary research (n=74) and a 17-screen interactive prototype for a hypothetical SBI YONO Youth feature.",
     "author": {
       "@type": "Person",
       "name": "Devgghya Kulshrestha",
@@ -54,7 +54,7 @@
         <p class="cs-subtitle">Converting late-night doomscroll friction into compounding micro-savings (+₹10/save) for students aged 18–24.</p>
 
         <div class="cs-meta-grid">
-          <div class="cs-meta-item"><span>Role</span><strong>Lead Product Designer</strong></div>
+          <div class="cs-meta-item"><span>Role</span><strong>Product Designer · 2-person team (with Manasvi)</strong></div>
           <div class="cs-meta-item"><span>Target Audience</span><strong>18–24 College Students (Android + iOS)</strong></div>
           <div class="cs-meta-item"><span>Banking Architecture</span><strong>SBI YONO + UPI AutoPay (Cross-Bank)</strong></div>
           <div class="cs-meta-item"><span>Success metric (planned)</span><strong>Share of sessions ended at intended checkpoint</strong></div>
@@ -70,7 +70,7 @@
           <h2>The Core Problem</h2>
           <p style="font-size:16px; font-weight:700; color:var(--ink); margin-bottom:12px;">"How might we help students leave an infinite scroll without shame—and convert that moment of self-control into an automatic, compounding financial habit?"</p>
           <div class="cs-disclaimer" style="margin:0;">
-            <strong>Banking Concept Disclaimer:</strong> Conceptual design extension for the SBI YONO ecosystem. Not an official State Bank of India release, approved investment product, or confirmed corporate partnership.
+            <strong>Academic concept, hypothetical client:</strong> B.Des coursework at Graphic Era University, built across three courses (User Research → UX Design Methods → Visual Interface Design). SBI is a client I chose to give the concept a business model. This is not an official State Bank of India release, approved investment product, or corporate partnership. Team: Manasvi (research lead) and me (fintech framing, behavioral architecture, interface and prototype).
           </div>
         </div>
 
@@ -78,13 +78,16 @@
         <div class="cs-act-section">
           <div class="cs-act-badge">🎬 ACT 1: THE HOOK</div>
           <h2 class="cs-act-title">The Midnight Scroll &amp; Micro-Leakage Trap</h2>
-          <p class="cs-lead-text">College students don't open Instagram with the intention of losing two hours. They open it to reply to a classmate's project message. But the algorithmic feed intercepts their attention—turning a 2-minute check-in into a late-night trance that destroys sleep and accelerates impulsive UPI food orders and checkout spending.</p>
+          <p class="cs-lead-text">College students don't open Instagram with the intention of losing two hours. They open it to reply to a classmate's project message. But the algorithmic feed intercepts their attention—turning a 2-minute check-in into a session that runs past the plan, and most often eats into sleep.</p>
 
-          <div class="cs-stats-grid" style="grid-template-columns:repeat(2,1fr);max-width:560px;">
-            <div class="cs-stat-box"><strong>42%</strong><span>Stop only upon acute 'Clock Shock' (1:40 AM)</span></div>
-            <div class="cs-stat-box"><strong>30%</strong><span>Opened app solely to reply to a single DM</span></div>
+          <div class="cs-stats-grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));max-width:760px;">
+            <div class="cs-stat-box"><strong>82%</strong><span>Ran longer than they intended (only 2.8% finished early)</span></div>
+            <div class="cs-stat-box"><strong>41%</strong><span>Stopped only when they checked the clock</span></div>
+            <div class="cs-stat-box"><strong>30%</strong><span>Opened the app to reply to a DM; only 12% came for the feed</span></div>
+            <div class="cs-stat-box"><strong>34%</strong><span>Said it delayed their planned bedtime</span></div>
           </div>
-          <p style="margin:10px 0 24px;font-size:11px;color:var(--muted);letter-spacing:.05em;">Primary survey, n = 57 · 8 interviews</p>
+          <p style="margin:10px 0 8px;font-size:11px;color:var(--muted);letter-spacing:.05em;">Primary survey, n = 74 (Aug–Oct 2026) · 8 interviews · self-selected, partly our own network · self-reported durations collected in buckets</p>
+          <p style="margin:0 0 24px;font-size:13px;line-height:1.6;color:#484640;"><strong>What this changed in the design:</strong> the median overshoot was about 12 minutes, so the checkpoint sits at 15 minutes, just past typical drift, rather than at a round number. And because 41% only stopped when they checked the clock, the product deliberately recreates that clock-check.</p>
 
           <div class="cs-quotes-pair">
             <div class="cs-quote">
@@ -123,7 +126,7 @@
         <div class="cs-act-section">
           <div class="cs-act-badge">🚀 ACT 3: THE UI RESOLUTION</div>
           <h2 class="cs-act-title">The Mindful Loop: From Impulse to Compounding Wealth</h2>
-          <p class="cs-lead-text">Mindful Pocket inverts the friction model. Instead of punishing app usage, it treats every intentional exit as a high-agency victory—instantly rewarding the student with a tangible +₹10 micro-saving into a liquid vault.</p>
+          <p class="cs-lead-text">Mindful Pocket inverts the friction model. Instead of punishing app usage, it treats every intentional exit as a win the student can see: +₹10 of their own money moves toward a goal they picked. It is not a cashback or a payout from the bank.</p>
 
           <div class="cs-walkthrough-block">
             <div class="cs-walkthrough-header">
@@ -134,11 +137,11 @@
 
             <div style="background:var(--paper-alt);border:1px solid var(--line);padding:24px;border-radius:6px;margin:24px 0 32px;">
               <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:10px;">
-                <strong style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;">High-Fidelity Wireframes · Post-Wireframe Stage</strong>
-                <span style="font-size:10px;background:var(--signal);color:var(--ink);padding:4px 8px;font-weight:800;border-radius:3px;text-transform:uppercase;">Visual Design in Progress</span>
+                <strong style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;">Wireframe pass (before visual design)</strong>
+                <span style="font-size:10px;background:var(--signal);color:var(--ink);padding:4px 8px;font-weight:800;border-radius:3px;text-transform:uppercase;">Visual design locked · 17 screens</span>
               </div>
               <p style="font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 20px;">
-                Completed behavioral architecture and 10 high-fidelity wireframes from Figma; final visual design polish is in progress. Note: early draft labels inside static screens (such as target year or compliance copy) reflect exploratory drafts prior to final copy calibration. Click any screen to inspect in full resolution.
+                These 10 screens are the earlier wireframe pass. The final visual design is now locked in Figma: 17 high-fidelity screens in a "Saffron &amp; Royal Ink" theme, chosen after exploring five themes, with an interactive prototype that runs the full story end to end (40 linked transitions, no dead ends). All text and interactive-boundary colour contrast checks pass. Draft labels inside these older screens are placeholders. Click any screen to see it full size.
               </p>
               <div class="cs-screens-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;">
                 <div class="cs-screen-item">
@@ -279,9 +282,10 @@
             <div style="background:var(--paper-alt);padding:18px;border-radius:4px;border:1px solid var(--line);">
               <strong style="display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;color:var(--blue);">Validated in Research</strong>
               <ul style="margin:0;padding-left:18px;font-size:12.5px;line-height:1.6;color:#484640;">
-                <li>Students exceed intended screen time in-app and report "clock shock".</li>
-                <li>Late-night overruns (11 PM - 2 AM) generate acute regret and anxiety.</li>
-                <li>Many extended browsing sessions originate from checking a single DM or notification.</li>
+                <li>82% of students run past their intended time; 41% only stop when they check the clock.</li>
+                <li>Only 14% felt satisfied afterwards; 55% felt annoyed, drained or guilty, so the design removes nothing users enjoy.</li>
+                <li>Sessions start with a DM (30%), empty time (32%) or reflex (22%), and rarely with the feed itself (12%).</li>
+                <li>The cost lands on sleep: 34% said it delayed bedtime. (The survey did not ask about time of day, so no exact late-night window is claimed.)</li>
               </ul>
             </div>
             <div style="background:var(--paper-alt);padding:18px;border-radius:4px;border:1px solid var(--line);">
@@ -310,7 +314,7 @@
 
           <h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:24px 0 10px;">Provenance &amp; Regulatory Frameworks</h3>
           <ul style="margin:0 0 24px;padding-left:18px;font-size:12px;line-height:1.6;color:var(--muted);">
-            <li>Primary user research: 57-student survey respondents, 8 in-depth interviews (U1 to U8).</li>
+            <li>Primary user research: anonymous student survey, 74 responses (19 Aug – 26 Oct 2026; recruited via campus QR posters, WhatsApp groups and Instagram stories), plus 8 in-depth interviews (U1 to U8). The form was revised during collection, so year-of-study breakdowns cover only part of the sample.</li>
             <li>NPCI, "AutoPay facility on UPI for recurring payments" (2020).</li>
             <li>RBI, "Processing of e-mandate on cards/UPI for recurring transactions" framework (2019–2021).</li>
             <li>AMFI, "Risks in Mutual Funds" and SEBI liquid-scheme investment guidelines.</li>

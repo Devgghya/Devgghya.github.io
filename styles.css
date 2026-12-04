@@ -406,3 +406,9 @@ body.modal-open { overflow:hidden; }
 .lm-arch-tag.is-ok { background:rgba(216,255,55,.15); color:var(--signal); }
 .lm-arch-tag.is-warn { background:rgba(245,158,11,.18); color:#fcd34d; }
 .cs-section .lm-arch-foot,.lm-arch-foot { margin:auto 0 0; padding-top:10px; border-top:1px solid rgba(255,255,255,.1); font-size:11.5px; color:#b8bec7; line-height:1.45; }
+
+/* Plantify Lab: real screenshot of the live client storefront */
+.plantify-visual { min-height:0; background:transparent; align-self:start; display:flex; flex-direction:column; }
+.plantify-shot { display:block; border:1px solid var(--line); border-top:0; overflow:hidden; background:#fff; }
+.plantify-shot img { display:block; width:100%; height:auto; transition:transform .4s ease; }
+.plantify-shot:hover img, .plantify-shot:focus-visible img { transform:scale(1.015); }
