@@ -3,35 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>SBI Mindful Pocket · In-Depth Case Study | Devgghya Kulshrestha</title>
-  <meta name="description" content="Turning late-night doomscrolling into compounding micro-savings: behavioral architecture, primary research (n=74) and a 17-screen interactive prototype for a hypothetical SBI YONO Youth feature.">
+  <title>SBI Mindful Pocket · Case Study | Devgghya Kulshrestha</title>
+  <meta name="description" content="A behavioral fintech concept that turns doomscroll exits into small savings for students. Primary research (n=74 + 8 interviews), 17 high-fidelity screens, a token-based design system and a clickable prototype. Academic project; SBI is a hypothetical client.">
   <link rel="canonical" href="https://devgghya.github.io/work/sbi-mindful-pocket/">
   <link rel="icon" href="../../assets/favicon.svg">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="SBI Mindful Pocket · In-Depth Case Study | Devgghya Kulshrestha">
-  <meta property="og:description" content="Turning late-night doomscrolling into compounding micro-savings: behavioral architecture, primary research (n=74) and a 17-screen interactive prototype for a hypothetical SBI YONO Youth feature.">
+  <meta property="og:title" content="SBI Mindful Pocket · Case Study | Devgghya Kulshrestha">
+  <meta property="og:description" content="Turning doomscroll exits into small savings for students: research, 17 hi-fi screens, design system and prototype. Academic concept.">
   <meta property="og:url" content="https://devgghya.github.io/work/sbi-mindful-pocket/">
-  <meta property="og:image" content="https://devgghya.github.io/assets/sbi_wireframes/sbi_wf_dashboard.png">
+  <meta property="og:image" content="https://devgghya.github.io/assets/sbi_screens/05-checkpoint.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SBI Mindful Pocket · In-Depth Case Study | Devgghya Kulshrestha">
-  <meta name="twitter:description" content="Turning late-night doomscrolling into compounding micro-savings: behavioral architecture, primary research (n=74) and a 17-screen interactive prototype for a hypothetical SBI YONO Youth feature.">
-  <meta name="twitter:image" content="https://devgghya.github.io/assets/sbi_wireframes/sbi_wf_dashboard.png">
+  <meta name="twitter:title" content="SBI Mindful Pocket · Case Study | Devgghya Kulshrestha">
+  <meta name="twitter:description" content="Turning doomscroll exits into small savings for students: research, 17 hi-fi screens, design system and prototype. Academic concept.">
+  <meta name="twitter:image" content="https://devgghya.github.io/assets/sbi_screens/05-checkpoint.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
   <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="sbi.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "TechArticle",
-    "headline": "SBI Mindful Pocket · In-Depth Case Study | Devgghya Kulshrestha",
-    "description": "Turning late-night doomscrolling into compounding micro-savings: behavioral architecture, primary research (n=74) and a 17-screen interactive prototype for a hypothetical SBI YONO Youth feature.",
-    "author": {
-      "@type": "Person",
-      "name": "Devgghya Kulshrestha",
-      "url": "https://devgghya.github.io"
-    }
+    "headline": "SBI Mindful Pocket · Case Study",
+    "description": "Behavioral fintech concept: research, 17 high-fidelity screens, design system and prototype. Academic project; SBI is a hypothetical client.",
+    "author": { "@type": "Person", "name": "Devgghya Kulshrestha", "url": "https://devgghya.github.io" }
   }
   </script>
 </head>
-<body>
+<body class="theme-sbi">
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header shell">
@@ -49,279 +49,267 @@
     <a class="back-link" href="../../#work">← All selected work</a>
 
     <article class="case-study-content">
-<p class="cs-eyebrow">FinTech / Behavioral Product Design / SBI YONO Concept</p>
-        <h1 class="cs-title">SBI Mindful Pocket</h1>
-        <p class="cs-subtitle">Converting late-night doomscroll friction into compounding micro-savings (+₹10/save) for students aged 18–24.</p>
 
-        <div class="cs-meta-grid">
-          <div class="cs-meta-item"><span>Role</span><strong>Product Designer · 2-person team (with Manasvi)</strong></div>
-          <div class="cs-meta-item"><span>Target Audience</span><strong>18–24 College Students (Android + iOS)</strong></div>
-          <div class="cs-meta-item"><span>Banking Architecture</span><strong>SBI YONO + UPI AutoPay (Cross-Bank)</strong></div>
-          <div class="cs-meta-item"><span>Success metric (planned)</span><strong>Share of sessions ended at intended checkpoint</strong></div>
+      <!-- HERO -->
+      <section class="sbi-hero">
+        <div>
+          <div class="sbi-brand-row">
+            <img src="../../assets/sbi_mindful_mark.svg" alt="SBI Mindful Pocket mark: a cream pause coin in a saffron pocket on royal indigo" width="44" height="44">
+            <span>Behavioral fintech · Mobile · 2026</span>
+          </div>
+          <h1 class="cs-title">SBI Mindful Pocket</h1>
+          <p class="cs-subtitle">Students open Instagram to answer one DM and look up an hour later. Mindful Pocket checks in at the moment the plan slips, and when they choose to leave, it moves ₹10 of their own money toward a goal they picked.</p>
+        </div>
+        <div class="sbi-hero-stage" aria-label="Three final screens from the night flow">
+          <figure>
+            <img src="../../assets/sbi_screens/04-intent-check.webp" alt="Intent check sheet over Instagram: Why are you opening Insta? Replying to a DM is selected" class="zoomable-img" tabindex="0" role="button" width="393" height="852">
+            <figcaption>Intent check</figcaption>
+          </figure>
+          <figure>
+            <img src="../../assets/sbi_screens/05-checkpoint.webp" alt="15-minute checkpoint over a reel: Still meant to be here? with Exit and stash ₹10, Take a 15s pause, 2 more mins and Dismiss" class="zoomable-img" tabindex="0" role="button" width="393" height="852">
+            <figcaption>15-minute checkpoint</figcaption>
+          </figure>
+          <figure>
+            <img src="../../assets/sbi_screens/07-exit-bridge.webp" alt="Exit screen: Nice, you stopped in time. Plus ₹10 saved to the Goa trip fund, ₹390 of ₹4,500" class="zoomable-img" tabindex="0" role="button" width="393" height="852">
+            <figcaption>Guilt-free exit</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="cs-meta-grid">
+        <div class="cs-meta-item"><span>My role</span><strong>Fintech framing, behavioral architecture, interface, design system, prototype</strong></div>
+        <div class="cs-meta-item"><span>Team</span><strong>Manasvi (research lead) and me</strong></div>
+        <div class="cs-meta-item"><span>Context</span><strong>B.Des coursework, Graphic Era University · 3 linked courses</strong></div>
+        <div class="cs-meta-item"><span>Output</span><strong>17 hi-fi screens · token system · clickable prototype</strong></div>
+      </div>
+
+      <p class="sbi-notice"><strong>Academic concept, hypothetical client.</strong> We built this across three courses: User Research, then UX Design Methods, then Visual Interface Design. I chose SBI as the client to give the behavioral idea a real business model. State Bank of India has no involvement. This is not an SBI product, an approved investment product or a partnership.</p>
+
+      <!-- ACT 1 -->
+      <section class="cs-act-section">
+        <div class="cs-act-badge">Act 1 · The problem</div>
+        <h2 class="cs-act-title">Opened for one DM. One hour gone.</h2>
+        <p class="cs-lead-text">We surveyed students about the last time they opened a short-video app. The pattern was not "I love scrolling". It was a small plan that quietly stopped applying.</p>
+
+        <div class="cs-stats-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));">
+          <div class="cs-stat-box"><strong>82%</strong><span>Ran longer than they intended (only 2.8% finished early)</span></div>
+          <div class="cs-stat-box"><strong>41%</strong><span>Stopped only when they checked the clock</span></div>
+          <div class="cs-stat-box"><strong>30%</strong><span>Opened the app to reply to a DM; only 12% came for the feed</span></div>
+          <div class="cs-stat-box"><strong>34%</strong><span>Said it delayed their planned bedtime</span></div>
+        </div>
+        <p class="sbi-note">Anonymous survey, n = 74 (19 Aug – 26 Oct 2026), plus 8 interviews. Recruited through campus QR posters, WhatsApp groups and Instagram stories, so the sample is self-selected and partly our own network. Durations are self-reported and were collected in ranges, so medians are approximate.</p>
+
+        <div class="cs-walkthrough-block">
+          <div class="cs-walkthrough-header">
+            <span class="cs-step-tag">How the data shaped the design</span>
+            <h3>Three findings became three product decisions</h3>
+          </div>
+          <ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.7;color:#3d3654;">
+            <li><strong>The median overshoot was about 12 minutes,</strong> so the check-in fires at 15 minutes, just past typical drift, not at a round "30 minutes".</li>
+            <li><strong>41% only stopped when they checked the clock,</strong> so the product recreates that clock-check on purpose.</li>
+            <li><strong>Only 14% felt satisfied afterwards and 55% felt annoyed, drained or guilty.</strong> Nothing enjoyable is being taken away, so the product never shames or bargains.</li>
+          </ul>
         </div>
 
-        <!-- Full-Resolution Hero Visual Banner -->
-        <figure class="cs-figure">
-          <img src="../../assets/sbi_moodboard_flow.webp" alt="SBI Mindful Pocket Design Language & Flow" loading="lazy" class="zoomable-img" tabindex="0" role="button">
-          <figcaption>Figure 1. Exploratory Moodboard &amp; Visual Direction Study (early visual concepts with illustrative figures shown prior to final regulatory calibration). Click image to inspect in full resolution.</figcaption>
-        </figure>
-
-        <div class="cs-card">
-          <h2>The Core Problem</h2>
-          <p style="font-size:16px; font-weight:700; color:var(--ink); margin-bottom:12px;">"How might we help students leave an infinite scroll without shame—and convert that moment of self-control into an automatic, compounding financial habit?"</p>
-          <div class="cs-disclaimer" style="margin:0;">
-            <strong>Academic concept, hypothetical client:</strong> B.Des coursework at Graphic Era University, built across three courses (User Research → UX Design Methods → Visual Interface Design). SBI is a client I chose to give the concept a business model. This is not an official State Bank of India release, approved investment product, or corporate partnership. Team: Manasvi (research lead) and me (fintech framing, behavioral architecture, interface and prototype).
+        <div class="cs-quotes-pair">
+          <div class="cs-quote">
+            <p>"Bas sone se pehle ek baar last time Insta check kar leti hu… I spent genuinely two hours watching Reels without realizing."</p>
+            <cite>Interview participant U6</cite>
+          </div>
+          <div class="cs-quote">
+            <p>"I thought I'd spend half an hour. When I looked at the clock and saw 1:40 AM, I felt pure shock. Hard screen lockouts just make me hit 'Ignore for 15 minutes'."</p>
+            <cite>Interview participant U1</cite>
           </div>
         </div>
+      </section>
 
-        <!-- ACT 1: THE HOOK -->
-        <div class="cs-act-section">
-          <div class="cs-act-badge">🎬 ACT 1: THE HOOK</div>
-          <h2 class="cs-act-title">The Midnight Scroll &amp; Micro-Leakage Trap</h2>
-          <p class="cs-lead-text">College students don't open Instagram with the intention of losing two hours. They open it to reply to a classmate's project message. But the algorithmic feed intercepts their attention—turning a 2-minute check-in into a session that runs past the plan, and most often eats into sleep.</p>
-
-          <div class="cs-stats-grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));max-width:760px;">
-            <div class="cs-stat-box"><strong>82%</strong><span>Ran longer than they intended (only 2.8% finished early)</span></div>
-            <div class="cs-stat-box"><strong>41%</strong><span>Stopped only when they checked the clock</span></div>
-            <div class="cs-stat-box"><strong>30%</strong><span>Opened the app to reply to a DM; only 12% came for the feed</span></div>
-            <div class="cs-stat-box"><strong>34%</strong><span>Said it delayed their planned bedtime</span></div>
-          </div>
-          <p style="margin:10px 0 8px;font-size:11px;color:var(--muted);letter-spacing:.05em;">Primary survey, n = 74 (Aug–Oct 2026) · 8 interviews · self-selected, partly our own network · self-reported durations collected in buckets</p>
-          <p style="margin:0 0 24px;font-size:13px;line-height:1.6;color:#484640;"><strong>What this changed in the design:</strong> the median overshoot was about 12 minutes, so the checkpoint sits at 15 minutes, just past typical drift, rather than at a round number. And because 41% only stopped when they checked the clock, the product deliberately recreates that clock-check.</p>
-
-          <div class="cs-quotes-pair">
-            <div class="cs-quote">
-              <p>"Bas sone se pehle ek baar last time Insta check kar leti hu… I spent genuinely two hours watching Reels without realizing."</p>
-              <cite>— Participant U6 (The Bedtime DM Trap · Graphic Era University)</cite>
-            </div>
-            <div class="cs-quote">
-              <p>"I thought I'd spend half an hour. When I looked at the clock and saw 1:40 AM, I felt pure shock. Hard screen lockouts just make me hit 'Ignore for 15 minutes'."</p>
-              <cite>— Participant U1 (The Clock Shock &amp; Limit Bypass)</cite>
-            </div>
-          </div>
+      <!-- ACT 2 -->
+      <section class="cs-act-section">
+        <div class="cs-act-badge">Act 2 · Why existing tools fail</div>
+        <h2 class="cs-act-title">Blockers punish. Students can't quit the app.</h2>
+        <div class="cs-business-grid">
+          <div class="cs-biz-card"><div class="cs-biz-num">01 · Lockouts get dismissed</div><h3>Screen-time limits feel like a scolding</h3><p>Interviewees described tapping "Ignore for 15 minutes" by reflex. A rule the user resents gets bypassed.</p></div>
+          <div class="cs-biz-card"><div class="cs-biz-num">02 · The app is also the classroom</div><h3>Blocking Instagram breaks real work</h3><p>Society updates, course groups and project DMs live on Instagram, so deleting it is not an option.</p></div>
+          <div class="cs-biz-card"><div class="cs-biz-num">03 · Saving feels out of reach</div><h3>Investing apps start too big</h3><p>KYC-heavy onboarding and minimum amounts feel large against pocket money. (Specific minimums still need market sampling.)</p></div>
         </div>
+      </section>
 
-        <!-- ACT 2: THE HIGH-ANXIETY FRICTION -->
-        <div class="cs-act-section">
-          <div class="cs-act-badge">⚡ ACT 2: THE HIGH-ANXIETY FRICTION</div>
-          <h2 class="cs-act-title">Why Existing Systems &amp; Traditional Banking Fail</h2>
-          
-          <div class="cs-flow-box">
-            <h3>1. The Blocker Paradox (Punitive Shame Fails)</h3>
-            <p>Built-in screen-time tools are easy to dismiss and can feel punitive or patronising. In interviews, students described bypassing strict limits (see Participant U1 in Act 1 above).</p>
-          </div>
+      <!-- ACT 3: NIGHT FLOW -->
+      <section class="cs-act-section">
+        <div class="cs-act-badge">Act 3 · The night flow</div>
+        <h2 class="cs-act-title">10:42 PM to 10:58 PM, screen by screen</h2>
+        <p class="cs-lead-text">The core loop is six screens. Every real decision stays with the student: the prototype auto-advances only where nothing is being decided.</p>
 
-          <div class="cs-flow-box">
-            <h3>2. The Co-Located Task Conflict</h3>
-            <p>Students cannot delete or blindly block Instagram because university societies, course groups, and peer DMs live there. Indiscriminate app blocking creates acute operational friction for genuine college responsibilities.</p>
-          </div>
-
-          <div class="cs-flow-box">
-            <h3>3. The FinTech Wall for Gen-Z</h3>
-            <p>Typical investing apps require KYC and PAN onboarding and often set minimum amounts that feel large against a student's pocket money. (Validation note: specific minimums and pocket-money figures require formal market sampling).</p>
-          </div>
+        <div class="sbi-flow is-six">
+          <figure class="sbi-screen">
+            <img src="../../assets/sbi_screens/03d-phone-home.webp" alt="Phone home screen at 10:42 PM with an SBI Mindful Pocket notification: guardrails active, check-in at 15 minutes" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852">
+            <figcaption><b>A quiet guardrail</b>No lock screen. A single notification says the check-in is set for 15 minutes.</figcaption>
+          </figure>
+          <figure class="sbi-screen">
+            <img src="../../assets/sbi_screens/04-intent-check.webp" alt="Intent check: Why are you opening Insta? Options: replying to a DM, posting a reel, looking for references, quick 5 min break, and Just let me in" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852">
+            <figcaption><b>Intent check</b>Before the feed loads: why are you here? "Just let me in" is always there. The DM option comes straight from the survey.</figcaption>
+          </figure>
+          <figure class="sbi-screen">
+            <img src="../../assets/sbi_screens/04b-instagram-reel.webp" alt="Mock Instagram reel playing, used to show the scroll in the prototype" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852">
+            <figcaption><b>The scroll happens</b>No interruptions for the first 15 minutes. The product isn't trying to stop Instagram.</figcaption>
+          </figure>
+          <figure class="sbi-screen">
+            <img src="../../assets/sbi_screens/05-checkpoint.webp" alt="Checkpoint sheet: 15 mins passed. Still meant to be here? You opened Insta for replying to a DM" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852">
+            <figcaption><b>The clock-check, on purpose</b>At 15 minutes it repeats their own reason back to them. Four ways out: exit and stash ₹10, a 15-second pause, 2 more minutes, or dismiss.</figcaption>
+          </figure>
+          <figure class="sbi-screen">
+            <img src="../../assets/sbi_screens/06-pause-byte.webp" alt="15-second breathing pause with a quick money thought about ₹10 per exit adding up to about ₹300 a month" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852">
+            <figcaption><b>15 seconds, one thought</b>A breathing ring and a single money fact. "Go back to Insta" is a real option. The demo never auto-advances this one.</figcaption>
+          </figure>
+          <figure class="sbi-screen">
+            <img src="../../assets/sbi_screens/07-exit-bridge.webp" alt="Exit celebration: Nice, you stopped in time. Plus ₹10 saved, 17 minutes saved tonight, 5-evening streak" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852">
+            <figcaption><b>Exit, without guilt</b>+₹10 moves to the Goa trip fund, framed against their own sleep goal rather than against Instagram.</figcaption>
+          </figure>
         </div>
+      </section>
 
-        <!-- ACT 3: THE UI RESOLUTION -->
-        <div class="cs-act-section">
-          <div class="cs-act-badge">🚀 ACT 3: THE UI RESOLUTION</div>
-          <h2 class="cs-act-title">The Mindful Loop: From Impulse to Compounding Wealth</h2>
-          <p class="cs-lead-text">Mindful Pocket inverts the friction model. Instead of punishing app usage, it treats every intentional exit as a win the student can see: +₹10 of their own money moves toward a goal they picked. It is not a cashback or a payout from the bank.</p>
-
-          <div class="cs-walkthrough-block">
-            <div class="cs-walkthrough-header">
-              <span class="cs-step-tag">Step 01 &amp; 02 · Screen Walkthrough</span>
-              <h3>Pre-Session Intent Gating &amp; The 15-Second Mindful Checkpoint</h3>
-              <p>Activating System 2 deliberate thinking before dopamine capture occurs, followed by an autonomous exit bridge.</p>
-            </div>
-
-            <div style="background:var(--paper-alt);border:1px solid var(--line);padding:24px;border-radius:6px;margin:24px 0 32px;">
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:10px;">
-                <strong style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;">Wireframe pass (before visual design)</strong>
-                <span style="font-size:10px;background:var(--signal);color:var(--ink);padding:4px 8px;font-weight:800;border-radius:3px;text-transform:uppercase;">Visual design locked · 17 screens</span>
-              </div>
-              <p style="font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 20px;">
-                These 10 screens are the earlier wireframe pass. The final visual design is now locked in Figma: 17 high-fidelity screens in a "Saffron &amp; Royal Ink" theme, chosen after exploring five themes, with an interactive prototype that runs the full story end to end (40 linked transitions, no dead ends). All text and interactive-boundary colour contrast checks pass. Draft labels inside these older screens are placeholders. Click any screen to see it full size.
-              </p>
-              <div class="cs-screens-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;">
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_welcome.png" alt="SBI Mindful Pocket Welcome & Onboarding Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>1. Onboarding &amp; Setup</span>
-                </div>
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_goal_setup.png" alt="SBI Goal Setup & Micro-Save Target Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>2. Goal Setup (+₹10 Save)</span>
-                </div>
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_intent_gate.png" alt="SBI Intent Gating Screen Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>3. Pre-Session Intent Gate</span>
-                </div>
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_triggers.png" alt="SBI App Intervention Trigger Select Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>4. Trigger App Selection</span>
-                </div>
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_checkpoint.png" alt="SBI Checkpoint Prompt Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>5. Checkpoint Reflection</span>
-                </div>
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_breathing_pause.png" alt="SBI 15-Second Breathing Pause Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>6. 15-Sec Breathing Pause</span>
-                </div>
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_exit_celebration.png" alt="SBI Exit Celebration & Micro-Save Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>7. Exit Celebration (+₹10)</span>
-                </div>
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_dashboard.png" alt="SBI Micro-Savings Dashboard Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>8. Dual Progress Dashboard</span>
-                </div>
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_bytes_feed.png" alt="SBI Habit-building Bytes Feed Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>9. Financial Bytes Feed</span>
-                </div>
-                <div class="cs-screen-item">
-                  <img src="../../assets/sbi_wireframes/sbi_wf_settings.png" alt="SBI Settings & Mandate Controls Wireframe" class="zoomable-img" loading="lazy" tabindex="0" role="button">
-                  <span>10. Cap &amp; Mandate Settings</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="cs-flow-box">
-              <h3>Behavioral Interaction Details</h3>
-              <ul style="margin:8px 0 0 16px; padding:0; font-size:13.5px; line-height:1.6; color:#484640;">
-                <li><strong>Intent Gating:</strong> On opening a monitored app, an unobtrusive 1-tap sheet asks: <em>"What is your intention?"</em> Options like <em>"Reply to DM"</em> allow instant access without scolding.</li>
-                <li><strong>15-Second Breath Cue:</strong> At the student's selected milestone (e.g. 15 min), a gentle ambient pulse introduces a reflective pause. No jarring crash or locked screen.</li>
-                <li><strong>Uncompromised Student Autonomy:</strong> The user has two explicit choices: <em>"Continue Mindfully"</em> (zero guilt, no lockouts) or <em>"Exit &amp; Stash (+₹10)"</em>.</li>
-                <li><strong>Immediate Dopamine Replacement:</strong> Exiting triggers an instant celebration animation: +₹10 credited to the student's personal goal (e.g., Goa Trip Fund, Laptop Stash).</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="cs-walkthrough-block">
-            <div class="cs-walkthrough-header">
-              <span class="cs-step-tag">Step 03 · System Architecture</span>
-              <h3>Complete Information Architecture &amp; Wireframe Progression</h3>
-              <p>A compact 3-tab bottom navigation (Home · Bytes · Profile) designed to prevent secondary doomscrolling within the banking app itself.</p>
-            </div>
-
-            <figure class="cs-figure">
-              <img src="../../assets/sbi_wireframes_flow.webp" alt="SBI Mindful Pocket Wireframe Flows" loading="lazy" class="zoomable-img" tabindex="0" role="button">
-              <figcaption>Figure 2. End-to-end low-fidelity to high-fidelity wireframe progression: onboarding, risky-hours configuration, goal setup, intent gating, checkpoint, and profile settings. Click to inspect full wireframes.</figcaption>
-            </figure>
-          </div>
+      <!-- SETUP -->
+      <section class="cs-act-section">
+        <div class="cs-act-badge">Setup · under a minute</div>
+        <h2 class="cs-act-title">Onboarding: four questions, no bank KYC</h2>
+        <p class="cs-lead-text">Setup asks only what the nudge needs: when scrolling catches them off guard, one savings goal, how much to put aside, and where the money goes.</p>
+        <div class="sbi-flow is-compact">
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/01-welcome.webp" alt="Welcome screen: Opened for 1 DM. 1 hour gone. With intent check, late-night UPI pause and stash ₹10 explained" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Welcome</b>The headline is the 30% DM finding, said in the student's own words.</figcaption></figure>
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/01b-sign-in.webp" alt="Sign in with mobile number OTP or Google, with a note that the app never reads DMs or feed" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Sign in</b>Phone or Google, plus "continue as guest". It says plainly that DMs and feed are never read.</figcaption></figure>
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/01c-verify-otp.webp" alt="OTP verification screen that auto-reads the SMS code" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Verify OTP</b>Reads the SMS code automatically, and the prototype advances by itself here.</figcaption></figure>
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/01d-link-upi.webp" alt="Link account: SBI Yono Student account found via mobile number, or connect any bank via UPI ID. UPI auto-stash capped at ₹50 per exit" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Where stashes go</b>An SBI account, or any bank through a UPI ID. Capped at ₹50 per exit, and you can unlink anytime.</figcaption></figure>
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/02-risky-moments.webp" alt="Risky moments: late night in bed, after checking DMs, after posting a reel, between assignments" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Risky moments</b>The student picks when they lose track of time. It's used only to time the reminders, never to lock apps.</figcaption></figure>
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/03-goal-pace.webp" alt="Goal and pace: Goa trip fund target ₹4,500, ₹10 per exit default, check in after 15 mins, midnight UPI pause toggle" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Goal &amp; pace</b>One goal only, a choice of ₹10, ₹20 or ₹50 per exit, a 15-minute default, and an optional midnight UPI pause.</figcaption></figure>
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/03b-all-set.webp" alt="All set summary: Goa trip fund, ₹10 per exit, check-in after 15 mins, midnight UPI pause on" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>All set</b>A plain summary of every rule, each one editable later in Profile.</figcaption></figure>
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/03c-home-day1.webp" alt="Home on day one with zero minutes saved and zero stashed, waiting for the first exit" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Day 1 home</b>An honest empty state: ₹0, 0 minutes, "waiting for 1st exit". No fake progress.</figcaption></figure>
         </div>
+      </section>
 
-        <!-- ACT 4: THE BANKING BUSINESS CLIMAX -->
-        <div class="cs-act-section">
-          <div class="cs-act-badge">04 / The business case</div>
-          <h2 class="cs-act-title">Business case (hypotheses to validate)</h2>
-          <p class="cs-lead-text">A sustainable product also has to work for the bank. The points below are hypotheses, not measured results.</p>
+      <!-- APP -->
+      <section class="cs-act-section">
+        <div class="cs-act-badge">The app · three tabs</div>
+        <h2 class="cs-act-title">A banking app built not to become another feed</h2>
+        <p class="cs-lead-text">Only three tabs: Home, Bytes and Profile. Bytes are 15 to 20 second reads with a daily count ("1 of 4"), so there's no infinite scroll inside the app that's meant to fix infinite scroll.</p>
+        <div class="sbi-flow is-six">
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/08-home.webp" alt="Home: 37 minutes saved off Reels, ₹140 stashed this week, minutes saved per day chart, Goa trip fund ₹390 of ₹4,500" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Home</b>Two numbers side by side: time taken back from Reels and money stashed, so the habit and the savings stay linked.</figcaption></figure>
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/09-money-bytes.webp" alt="Money Bytes: 15-second reads on hostel and college money, read today 1 of 4" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Money Bytes</b>15-second reads about hostel and college money. A progress bar shows "1 of 4" read today.</figcaption></figure>
+          <figure class="sbi-screen"><img src="../../assets/sbi_screens/10-profile.webp" alt="Profile: gentle mode, check-in timer 15 min, midnight UPI pause, save per exit ₹10, SBI savings account, auto-save rule, pause log" class="zoomable-img" loading="lazy" tabindex="0" role="button" width="393" height="852"><figcaption><b>Profile</b>Every rule from setup can be changed here, along with the linked account and a log of past pauses.</figcaption></figure>
+        </div>
+      </section>
 
-          <div class="cs-business-grid">
-            <div class="cs-biz-card">
-              <div class="cs-biz-num">01 / CASA DEPOSITS</div>
-              <h3>Early Primary-Bank Relationship</h3>
-              <p>Hypothesis: an early student relationship could build primary-bank loyalty, with small daily savings pooling at low acquisition cost. (Open design decision: CASA deposit vs. liquid fund sweep; both models explored).</p>
-            </div>
+      <!-- DESIGN SYSTEM -->
+      <section class="cs-act-section">
+        <div class="cs-act-badge">Design system</div>
+        <h2 class="cs-act-title">Saffron &amp; Royal Ink</h2>
+        <p class="cs-lead-text">A calm, warm palette instead of the red alerts and dense dashboards typical of banking apps. I explored five themes as Figma variable modes before locking this one. The app's own surfaces take their colours from tokens; only the mock Instagram and iOS chrome is drawn by hand.</p>
 
-            <div class="cs-biz-card">
-              <div class="cs-biz-num">02 / LTV EXPANSION</div>
-              <h3>Long-Term Product Affinity</h3>
-              <p>Hypothesis: an early primary-bank relationship could support later products such as education loans and cards. Untested.</p>
-            </div>
-
-            <div class="cs-biz-card">
-              <div class="cs-biz-num">03 / ECOSYSTEM</div>
-              <h3>Brand-Sponsored Savings Milestones</h3>
-              <p>Hypothesis: partner-funded rewards could boost savings milestones. Sponsorship terms are untested.</p>
-            </div>
-
-            <div class="cs-biz-card">
-              <div class="cs-biz-num">04 / INFRASTRUCTURE</div>
-              <h3>Batch UPI Settlement Design</h3>
-              <p>Batching the day's micro-saves into one collection (capped at ₹100) means far fewer individual mandate transactions than charging ₹10 per exit.</p>
+        <div class="sbi-ds">
+          <div class="sbi-ds-card">
+            <h3>Core colour tokens</h3>
+            <div class="sbi-swatches">
+              <div class="sbi-swatch"><i style="background:#FFFBF5;border-bottom:1px solid var(--line)"></i><span><b>Warm Ivory</b>#FFFBF5 · canvas</span></div>
+              <div class="sbi-swatch"><i style="background:#F7EFE2"></i><span><b>Soft Sand</b>#F7EFE2 · surface</span></div>
+              <div class="sbi-swatch"><i style="background:#2E246E"></i><span><b>Royal Indigo</b>#2E246E · primary action</span></div>
+              <div class="sbi-swatch"><i style="background:#D97706"></i><span><b>Saffron</b>#D97706 · money, progress (fills)</span></div>
+              <div class="sbi-swatch"><i style="background:#A45A05"></i><span><b>Saffron text</b>#A45A05 · 5.0:1 on ivory</span></div>
+              <div class="sbi-swatch"><i style="background:#0F766E"></i><span><b>Calm Teal</b>#0F766E · support</span></div>
             </div>
           </div>
-
-          <div class="cs-walkthrough-block">
-            <div class="cs-walkthrough-header">
-              <span class="cs-step-tag">Banking Architecture</span>
-              <h3>Cross-Bank Funding &amp; NPCI e-Mandate Pipeline</h3>
-              <p>Students can fund their Mindful Pocket from any Indian bank (SBI, HDFC, ICICI, Axis) via an authorized daily recurring mandate.</p>
+          <div class="sbi-ds-card sbi-type">
+            <h3>Type</h3>
+            <div class="t-display">Plus Jakarta Sans</div><p>Display and headings</p>
+            <div class="t-body">Inter for body copy and controls</div><p>Body</p>
+            <div class="t-mono">Guardrails active</div><p>JetBrains Mono for status chips</p>
+            <div class="sbi-logo-tile">
+              <img src="../../assets/sbi_mindful_mark.svg" alt="SBI Mindful Pocket mark" width="64" height="64">
+              <p><b>The mark:</b> a cream pause coin dropping into a saffron pocket, on royal indigo. It's meant to read as the product's two ideas, pause and save, in one shape.</p>
             </div>
-
-            <figure class="cs-figure">
-              <img src="../../assets/sbi_crossbank_mandate_flow.webp" alt="SBI Cross-Bank Mandate and Multi-Bank AutoPay Flow" loading="lazy" class="zoomable-img" tabindex="0" role="button">
-              <figcaption>Figure 3. Cross-bank funding architecture: NPCI e-mandate registration, daily batch aggregation, and distinct accounting separation between pending commitments and settled liquid fund units. Click to view high-res diagram.</figcaption>
-            </figure>
           </div>
         </div>
 
-        <!-- Compliance & Regulatory Guardrails -->
-        <div class="cs-section">
-          <h2>Compliance, Ethics &amp; Regulatory Safeguards</h2>
-          <div class="cs-flow-box">
-            <h3>Key Safeguards Enforced by Design</h3>
-            <ul style="margin:8px 0 0 16px; padding:0; font-size:13.5px; line-height:1.6; color:#484640;">
-              <li><strong>Zero Shame Vocabulary:</strong> The interface strictly eliminates punitive words like "addicted", "failed limit", or "punished". Exits are framed exclusively as high-agency wins.</li>
-              <li><strong>Zero Forced Withdrawals:</strong> Money is NEVER deducted because a student stays in an app. Debits only occur when the student explicitly chooses to exit and stash.</li>
-              <li><strong>Absolute Ledger Transparency:</strong> The UI maintains a strict separation between <em>Pending Commitments</em> (behavioral tracking) and <em>Confirmed Bank Balances</em>. No investment is reported before NPCI clearance.</li>
-              <li><strong>RBI and NPCI alignment (design intent):</strong> Configurable daily caps (e.g. ₹100), pre-debit notifications and 1-tap pause/revoke, designed around RBI e-mandate guidelines. Concept only; requires regulatory and partner review before any launch.</li>
-              <li><strong>Privacy by design:</strong> The concept uses only on-device usage timestamps through Android <code>UsageStatsManager</code> and iOS <code>FamilyControls</code>. It never reads messages, photos or browsing data.</li>
+        <div class="sbi-facts">
+          <div><strong>13 × 7</strong><span>semantic colour variables × theme modes</span></div>
+          <div><strong>5</strong><span>themes explored before locking one</span></div>
+          <div><strong>40</strong><span>prototype links across 17 screens, no dead ends</span></div>
+          <div><strong>343</strong><span>variable actions driving prototype state</span></div>
+        </div>
+
+        <div class="cs-walkthrough-block">
+          <div class="cs-walkthrough-header">
+            <span class="cs-step-tag">Self-audit</span>
+            <h3>We audited our own file, it failed, and we fixed it</h3>
+          </div>
+          <ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.7;color:#3d3654;">
+            <li>Saffron text failed contrast. I split it into two tokens: a fill (#D97706, so the bars and toggles stay bright) and a darker text colour (#A45A05). 22 text layers were rebound.</li>
+            <li>Inputs and outlined buttons had near-invisible edges, so I added a <code>border/strong</code> token at 3:1 and applied it to the 9 interactive boundaries.</li>
+            <li>A content pass fixed contradictions a panel would catch: one fund showing two different totals, a 42-minute "tonight" figure against a 37-minute week, and progress bars that didn't match their amounts.</li>
+          </ul>
+          <p class="sbi-note">What I can claim: every text and interactive-boundary colour contrast check passes. What I can't: I haven't tested screen readers, focus order, touch-target size or motion, so I don't call this "fully accessible".</p>
+        </div>
+
+        <h3 style="font-size:15px;margin:30px 0 4px;">How far the design moved</h3>
+        <div class="sbi-evolution">
+          <figure><img src="../../assets/sbi_wireframes/sbi_wf_checkpoint.png" alt="Earlier version of the checkpoint screen, before the final visual design" class="zoomable-img" loading="lazy" tabindex="0" role="button"><figcaption>Checkpoint · earlier version</figcaption></figure>
+          <figure><img src="../../assets/sbi_screens/05-checkpoint.webp" alt="Final checkpoint screen" class="zoomable-img" loading="lazy" tabindex="0" role="button"><figcaption>Checkpoint · final</figcaption></figure>
+          <figure><img src="../../assets/sbi_wireframes/sbi_wf_dashboard.png" alt="Earlier version of the home dashboard, before the final visual design" class="zoomable-img" loading="lazy" tabindex="0" role="button"><figcaption>Home · earlier version</figcaption></figure>
+          <figure><img src="../../assets/sbi_screens/08-home.webp" alt="Final home screen" class="zoomable-img" loading="lazy" tabindex="0" role="button"><figcaption>Home · final</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- BUSINESS + MONEY -->
+      <section class="cs-act-section">
+        <div class="cs-act-badge">Why a bank would build it</div>
+        <h2 class="cs-act-title">The ₹10 is the student's money, not a reward</h2>
+        <p class="cs-lead-text">Each exit moves the student's own money into their own savings pocket, the same mechanic Jar uses for digital gold. SBI pays nothing out. The bank's return is the deposit relationship this habit creates. If a reader thinks the bank funds ₹10 per exit, the business case reads as a cost and falls apart. The points below are hypotheses, not results.</p>
+        <div class="cs-business-grid">
+          <div class="cs-biz-card"><div class="cs-biz-num">01 · Deposits</div><h3>An early primary-bank relationship</h3><p>Small, frequent stashes could make SBI a student's first everyday account, at low acquisition cost.</p></div>
+          <div class="cs-biz-card"><div class="cs-biz-num">02 · Lifetime value</div><h3>Later products</h3><p>An early relationship could lead to education loans and cards later on. Untested.</p></div>
+          <div class="cs-biz-card"><div class="cs-biz-num">03 · Cost to run</div><h3>Fewer transactions</h3><p>Moves from other banks are batched into one daily UPI AutoPay collection rather than charged per exit.</p></div>
+        </div>
+
+        <div class="sbi-money" aria-label="How the money moves">
+          <div><em>In the app</em><b>Exit &amp; stash</b>Each exit logs ₹10, ₹20 or ₹50 as "pending". It isn't shown as saved yet.</div>
+          <div><em>SBI account</em><b>Internal transfer</b>For linked SBI accounts, the move is an internal transfer to the pocket.</div>
+          <div><em>Other banks</em><b>One daily UPI AutoPay</b>For other banks, the day's stashes are collected once, under a mandate the student can pause or revoke.</div>
+          <div><em>Pocket</em><b>Settled balance</b>It shows as saved only after the money has actually moved, so pending and confirmed amounts never blur.</div>
+        </div>
+        <p class="sbi-note">Design intent only. Mandate limits, KYC for fund folios and settlement timing all need regulatory and partner review before anything like this could launch.</p>
+      </section>
+
+      <!-- SAFEGUARDS + FEASIBILITY -->
+      <section class="cs-act-section">
+        <div class="cs-act-badge">Safeguards &amp; feasibility</div>
+        <h2 class="cs-act-title">What the design promises, and what it can't yet</h2>
+        <div class="sbi-gaps">
+          <div class="ok">
+            <h3>Built into the design</h3>
+            <ul>
+              <li>No shame words. Exits read as wins and staying is never punished.</li>
+              <li>Money only moves when the student chooses to exit. Staying in the app never costs anything.</li>
+              <li>Caps per exit (₹50 maximum), pause and unlink controls in Profile.</li>
+              <li>Uses only app-usage timestamps (Android <code>UsageStatsManager</code>, iOS <code>FamilyControls</code>). It never reads messages, photos or the feed.</li>
+            </ul>
+          </div>
+          <div class="todo">
+            <h3>Not yet validated</h3>
+            <ul>
+              <li><strong>No usability testing yet.</strong> Plan: 5 to 8 sessions on onboarding, plus a test of whether students understand where their money sits (pending, collected or settled).</li>
+              <li>Whether students will authorise a recurring UPI mandate for micro-savings.</li>
+              <li>iOS requires Apple's Family Controls entitlement. On Android, overlay prompts depend on permissions, and Google Play bans using Accessibility Services as blanket interceptors.</li>
+              <li>The survey never asked about time of day or spending, so the midnight UPI pause is a design hypothesis, not a research finding.</li>
             </ul>
           </div>
         </div>
 
-
-        <!-- Appendix C: Restored Credibility Sections -->
-        <div class="cs-credibility-block" style="border-top:1px solid var(--line);margin-top:40px;padding-top:32px;">
-          <h2 style="font-size:16px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:18px;">Research &amp; Feasibility Evaluation</h2>
-          
-          <div class="cs-credibility-grid">
-            <div style="background:var(--paper-alt);padding:18px;border-radius:4px;border:1px solid var(--line);">
-              <strong style="display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;color:var(--blue);">Validated in Research</strong>
-              <ul style="margin:0;padding-left:18px;font-size:12.5px;line-height:1.6;color:#484640;">
-                <li>82% of students run past their intended time; 41% only stop when they check the clock.</li>
-                <li>Only 14% felt satisfied afterwards; 55% felt annoyed, drained or guilty, so the design removes nothing users enjoy.</li>
-                <li>Sessions start with a DM (30%), empty time (32%) or reflex (22%), and rarely with the feed itself (12%).</li>
-                <li>The cost lands on sleep: 34% said it delayed bedtime. (The survey did not ask about time of day, so no exact late-night window is claimed.)</li>
-              </ul>
-            </div>
-            <div style="background:var(--paper-alt);padding:18px;border-radius:4px;border:1px solid var(--line);">
-              <strong style="display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;color:var(--warn-ink);">Assumed / To Be Validated</strong>
-              <ul style="margin:0;padding-left:18px;font-size:12.5px;line-height:1.6;color:#484640;">
-                <li>Willingness to authorize recurring UPI AutoPay e-mandates for micro-savings.</li>
-                <li>Multi-bank cross-funding success and auto-sweep settlement latency.</li>
-                <li>Student qualification and KYC friction for liquid mutual fund folios.</li>
-                <li>Unit economics for brand sponsorship and merchant streak rewards.</li>
-              </ul>
-            </div>
-          </div>
-
-          <h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:24px 0 10px;">Platform Technical Feasibility</h3>
-          <p style="font-size:13px;line-height:1.6;color:#484640;margin-bottom:16px;">
-            <strong>Android:</strong> Usage monitoring relies on <code>UsageStatsManager</code>. Interstitial overlay prompts depend on user-granted permissions and OS background execution limits; Google Play policy strictly prohibits using Accessibility Services as blanket interceptors.<br>
-            <strong>iOS:</strong> Relies on Apple's official <code>FamilyControls</code> and <code>ManagedSettings</code> entitlements inside the sandbox, requiring specialized entitlement approval.
-          </p>
-
-          <h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:24px 0 10px;">Proposed Usability Testing Plan</h3>
-          <ol style="margin:0 0 24px;padding-left:20px;font-size:13px;line-height:1.6;color:#484640;">
-            <li>Conduct 5 to 8 formative usability tests evaluating onboarding comprehension and trigger configuration.</li>
-            <li>Execute a 3-stage mental model test verifying student comprehension of where saved funds reside: immediate exit, daily mandate execution, and liquid fund allotment.</li>
-            <li>Run an A/B study comparing the guilt-free mindful checkpoint against standard operating system lockouts to measure perceived agency and compliance.</li>
-          </ol>
-
-          <h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:24px 0 10px;">Provenance &amp; Regulatory Frameworks</h3>
-          <ul style="margin:0 0 24px;padding-left:18px;font-size:12px;line-height:1.6;color:var(--muted);">
-            <li>Primary user research: anonymous student survey, 74 responses (19 Aug – 26 Oct 2026; recruited via campus QR posters, WhatsApp groups and Instagram stories), plus 8 in-depth interviews (U1 to U8). The form was revised during collection, so year-of-study breakdowns cover only part of the sample.</li>
-            <li>NPCI, "AutoPay facility on UPI for recurring payments" (2020).</li>
-            <li>RBI, "Processing of e-mandate on cards/UPI for recurring transactions" framework (2019–2021).</li>
-            <li>AMFI, "Risks in Mutual Funds" and SEBI liquid-scheme investment guidelines.</li>
-            <li>Apple Developer, "Requesting the Family Controls entitlement" documentation.</li>
-          </ul>
-          <p style="font-size:11px;color:var(--muted);font-style:italic;">Proposed technical and financial integrations require regulatory review and partner validation prior to any deployment.</p>
-        </div>
+        <h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:28px 0 10px;">Sources</h3>
+        <ul style="margin:0 0 18px;padding-left:18px;font-size:12px;line-height:1.6;color:var(--muted);">
+          <li>Primary research: anonymous student survey, 74 responses (19 Aug – 26 Oct 2026), plus 8 in-depth interviews (U1 to U8). The form changed during collection, so year-of-study breakdowns cover only part of the sample.</li>
+          <li>NPCI, "AutoPay facility on UPI for recurring payments" (2020).</li>
+          <li>RBI, framework for processing e-mandates on cards/UPI for recurring transactions (2019–2021).</li>
+          <li>AMFI and SEBI guidance on liquid mutual fund schemes and their risks.</li>
+          <li>Apple Developer documentation on requesting the Family Controls entitlement.</li>
+        </ul>
+      </section>
     </article>
 
     <div class="cs-pagination">

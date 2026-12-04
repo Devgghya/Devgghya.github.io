@@ -1,0 +1,138 @@
+/* SBI Mindful Pocket case study — themed with the project's own
+   "Saffron & Royal Ink" design system (Figma: SBI Mindful Colors).
+   Scoped to body.theme-sbi so the rest of the portfolio is untouched.
+   Saffron #D97706 is used for fills only; text uses #A45A05 (5.0:1 on ivory). */
+
+body.theme-sbi {
+  --paper:#FFFBF5;        /* Warm Ivory — page ground */
+  --paper-2:#F7EFE2;      /* Soft Sand */
+  --paper-alt:#F7EFE2;
+  --white:#FFFFFF;        /* Card White */
+  --ink:#1C1733;
+  --muted:#605874;
+  --line:rgba(46,36,110,.16);
+  --blue:#2E246E;         /* Royal Indigo — primary actions */
+  --blue-hover:#231B57;
+  --blue-tint:rgba(46,36,110,.07);
+  --signal:#D97706;       /* Saffron — money, selection, progress (fills) */
+  --saffron-text:#A45A05; /* accent/primary-text */
+  --saffron-tint:#FEF3DC;
+  --teal:#0F766E;         /* Calm Teal — supporting accent */
+  --border-strong:#B4894B;
+  background:var(--paper);
+  font-family:"Inter",Arial,Helvetica,sans-serif;
+}
+body.theme-sbi ::selection { background:var(--saffron-tint); color:var(--ink); }
+body.theme-sbi h1, body.theme-sbi h2, body.theme-sbi h3,
+body.theme-sbi .monogram, body.theme-sbi .sbi-display { font-family:"Plus Jakarta Sans","Inter",Arial,sans-serif; }
+body.theme-sbi .skip-link { background:var(--saffron-tint); }
+body.theme-sbi .button-primary { background:var(--blue); color:#fff; border-color:var(--blue); }
+body.theme-sbi .button-primary:hover { background:var(--blue-hover); }
+body.theme-sbi .monogram span { color:var(--signal); }
+
+/* ---------- Hero ---------- */
+.sbi-hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); gap:48px; align-items:center; margin:28px 0 8px; }
+.sbi-brand-row { display:flex; align-items:center; gap:12px; margin:0 0 18px; }
+.sbi-brand-row img { width:44px; height:44px; }
+.sbi-brand-row span { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--saffron-text); }
+.theme-sbi .cs-title { font-size:clamp(42px,5vw,72px); letter-spacing:-.045em; line-height:.98; color:var(--ink); }
+.theme-sbi .cs-subtitle { color:#3d3654; font-size:clamp(17px,1.5vw,21px); }
+.sbi-hero-stage { position:relative; background:radial-gradient(circle at 70% 18%,rgba(217,119,6,.28),transparent 42%),linear-gradient(160deg,#2E246E,#1C1640); border-radius:28px; padding:36px 22px 30px; display:flex; justify-content:center; align-items:flex-end; gap:14px; min-height:520px; overflow:hidden; }
+.sbi-hero-stage figure { margin:0; flex:1 1 0; max-width:220px; }
+.sbi-hero-stage figure:nth-child(2) { transform:translateY(-26px); max-width:240px; }
+.sbi-hero-stage img { width:100%; height:auto; border-radius:30px; box-shadow:0 26px 60px rgba(8,4,30,.5); }
+.sbi-hero-stage figcaption { margin-top:12px; text-align:center; color:#E9E4FF; font-size:11px; font-weight:600; letter-spacing:.06em; }
+
+/* ---------- Meta + notice ---------- */
+.theme-sbi .cs-meta-grid { margin-top:36px; }
+.theme-sbi .cs-meta-item strong { font-size:13.5px; }
+.sbi-notice { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--signal); border-radius:14px; padding:20px 24px; margin:28px 0 8px; font-size:14px; line-height:1.65; color:#3d3654; }
+.sbi-notice strong { color:var(--ink); }
+
+/* ---------- Sections ---------- */
+.theme-sbi .cs-act-section { border-top:1px solid var(--line); }
+.theme-sbi .cs-act-badge { background:var(--saffron-tint); color:var(--saffron-text); border-radius:999px; padding:6px 12px; }
+.theme-sbi .cs-act-title { font-size:clamp(28px,3vw,44px); }
+.theme-sbi .cs-stat-box { background:var(--white); border-radius:16px; border-color:var(--line); }
+.theme-sbi .cs-stat-box strong { color:var(--blue); font-family:"Plus Jakarta Sans","Inter",sans-serif; }
+.theme-sbi .cs-quote { border-left-color:var(--signal); background:var(--saffron-tint); border-radius:0 12px 12px 0; }
+.theme-sbi .cs-flow-box, .theme-sbi .cs-biz-card { background:var(--white); border-radius:16px; }
+.theme-sbi .cs-biz-num { color:var(--saffron-text); }
+.theme-sbi .cs-walkthrough-block { background:var(--paper-2); border-radius:20px; border-color:var(--line); }
+.theme-sbi .cs-step-tag { color:var(--blue); background:var(--blue-tint); border-radius:999px; }
+.sbi-note { font-size:12px; color:var(--muted); letter-spacing:.02em; line-height:1.55; margin:10px 0 0; }
+
+/* ---------- Screen flows ---------- */
+.sbi-flow { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:26px 20px; margin:26px 0 10px; counter-reset:step; }
+.sbi-flow.is-six { grid-template-columns:repeat(3,minmax(0,1fr)); max-width:940px; gap:30px 34px; }
+.sbi-screen { margin:0; display:flex; flex-direction:column; }
+.sbi-screen img { width:100%; height:auto; border-radius:26px; box-shadow:0 14px 34px rgba(46,36,110,.16); cursor:zoom-in; background:var(--paper); }
+.sbi-screen img:focus-visible { outline:3px solid var(--signal); outline-offset:4px; }
+.sbi-screen figcaption { margin-top:14px; font-size:13.5px; line-height:1.55; color:#3d3654; }
+.sbi-screen figcaption b { display:block; font-family:"Plus Jakarta Sans","Inter",sans-serif; font-size:14.5px; color:var(--ink); margin-bottom:3px; }
+.sbi-screen figcaption b::before { counter-increment:step; content:counter(step,decimal-leading-zero) "  "; color:var(--saffron-text); font-weight:800; }
+.sbi-flow.is-compact { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.sbi-flow.is-compact figcaption { font-size:12.5px; }
+
+/* ---------- Before / after ---------- */
+.sbi-evolution { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; align-items:start; margin:22px 0; }
+.sbi-evolution figure { margin:0; }
+.sbi-evolution img { width:100%; height:auto; border-radius:20px; border:1px solid var(--line); background:#fff; cursor:zoom-in; }
+.sbi-evolution figcaption { margin-top:8px; font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+
+/* ---------- Design system ---------- */
+.sbi-ds { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:22px; margin:24px 0; }
+.sbi-ds-card { background:var(--white); border:1px solid var(--line); border-radius:20px; padding:24px; }
+.sbi-ds-card h3 { margin:0 0 14px; font-size:15px; letter-spacing:-.01em; }
+.sbi-swatches { display:grid; grid-template-columns:repeat(auto-fill,minmax(118px,1fr)); gap:12px; }
+.sbi-swatch { border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fff; }
+.sbi-swatch i { display:block; height:58px; }
+.sbi-swatch span { display:block; padding:8px 10px 10px; font-size:11.5px; line-height:1.35; color:#3d3654; }
+.sbi-swatch span b { display:block; color:var(--ink); font-size:12px; }
+.sbi-type p { margin:0 0 12px; color:#3d3654; font-size:13px; }
+.sbi-type .t-display { font-family:"Plus Jakarta Sans",sans-serif; font-weight:800; font-size:30px; letter-spacing:-.03em; color:var(--ink); line-height:1.05; margin-bottom:4px; }
+.sbi-type .t-body { font-family:"Inter",sans-serif; font-size:16px; color:var(--ink); margin-bottom:4px; }
+.sbi-type .t-mono { font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; background:var(--saffron-tint); color:var(--saffron-text); display:inline-block; padding:4px 10px; border-radius:999px; margin-bottom:4px; }
+.sbi-logo-tile { display:flex; gap:16px; align-items:center; margin-top:18px; padding-top:18px; border-top:1px solid var(--line); }
+.sbi-logo-tile img { width:64px; height:64px; }
+.sbi-logo-tile p { margin:0; font-size:13px; line-height:1.55; color:#3d3654; }
+.sbi-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:14px; margin:20px 0 0; }
+.sbi-facts div { background:var(--white); border:1px solid var(--line); border-radius:16px; padding:16px 18px; }
+.sbi-facts strong { display:block; font-family:"Plus Jakarta Sans",sans-serif; font-size:26px; color:var(--blue); letter-spacing:-.02em; }
+.sbi-facts span { font-size:12px; color:var(--muted); line-height:1.4; }
+
+/* ---------- Money flow diagram ---------- */
+.sbi-money { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:22px 0 8px; }
+.sbi-money div { position:relative; background:var(--white); border:1px solid var(--line); border-radius:16px; padding:16px; font-size:13px; line-height:1.5; color:#3d3654; }
+.sbi-money div b { display:block; font-family:"Plus Jakarta Sans",sans-serif; color:var(--ink); font-size:14px; margin-bottom:4px; }
+.sbi-money div em { display:inline-block; font-style:normal; font-size:10.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--teal); margin-bottom:6px; }
+.sbi-money div:not(:last-child)::after { content:"→"; position:absolute; right:-12px; top:50%; transform:translate(50%,-50%); color:var(--saffron-text); font-weight:800; }
+
+/* ---------- Gaps ---------- */
+.sbi-gaps { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:20px 0; }
+.sbi-gaps div { background:var(--white); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+.sbi-gaps h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.08em; }
+.sbi-gaps .ok h3 { color:var(--teal); }
+.sbi-gaps .todo h3 { color:var(--saffron-text); }
+.sbi-gaps ul { margin:0; padding-left:18px; font-size:13px; line-height:1.6; color:#3d3654; }
+
+@media (max-width:1050px) {
+  .sbi-hero { grid-template-columns:1fr; }
+  .sbi-hero-stage { min-height:0; }
+  .sbi-flow.is-six { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .sbi-flow.is-compact { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .sbi-ds { grid-template-columns:1fr; }
+  .sbi-money { grid-template-columns:1fr 1fr; }
+  .sbi-money div:nth-child(2)::after { display:none; }
+}
+@media (max-width:640px) {
+  .sbi-hero-stage { padding:24px 12px 22px; gap:8px; border-radius:20px; }
+  .sbi-hero-stage figure:nth-child(2) { transform:translateY(-14px); }
+  .sbi-hero-stage img { border-radius:18px; }
+  .sbi-hero-stage figcaption { font-size:9.5px; }
+  .sbi-flow.is-six, .sbi-flow.is-compact { grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 14px; }
+  .sbi-screen img { border-radius:18px; }
+  .sbi-evolution { grid-template-columns:1fr 1fr; }
+  .sbi-money, .sbi-gaps { grid-template-columns:1fr; }
+  .sbi-money div::after { display:none; }
+}
