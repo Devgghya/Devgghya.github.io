@@ -12,9 +12,9 @@ g=d.body.lastElementChild;[,im,cp]=g.children;
 g.onclick=({target:t})=>{if(t==g||t==g.firstChild)g.close()};
 g.onclose=()=>{im.removeAttribute('src');from.focus()}}
 from=a;
-const c=a.closest('li,figure')?.querySelector('figcaption,.cap');
+const c=a.closest('li,figure')?.querySelector('figcaption,.cap'),t=c?.querySelector('.flow__time');
 im.src=a.dataset.full2x||a.href;im.alt=a.querySelector('img')?.alt||'';
-cp.textContent=c?c.textContent.trim():(a.ariaLabel||'').replace('Enlarge: ','');
+cp.textContent=a.dataset.cap||(c?(t?t.textContent+'. ':'')+[...c.childNodes].filter(n=>n!=t).map(n=>n.textContent).join('').trim():(a.ariaLabel||'').replace('Enlarge: ',''));
 g.showModal();g.firstChild.focus()});
 const h=()=>{const el=id(location.hash.slice(1)),x=el?.closest('details');if(x&&!x.open){x.open=true;el.scrollIntoView()}};
 h();addEventListener('hashchange',h);

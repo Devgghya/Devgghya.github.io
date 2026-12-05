@@ -52,11 +52,11 @@
   </header>
 
   <main id="main">
-    <section id="summary" class="cs-tldr shell" aria-labelledby="cs-title">
+    <section id="summary" class="cs-tldr cs-tldr--facts-row shell" aria-labelledby="cs-title">
       <div class="cs-tldr__head">
         <p class="cs-label">LedgerMate</p>
         <h1 id="cs-title">Daily bill entry at work: about 5 hours down to 5 minutes</h1>
-        <p class="lead">Self-measured on my daily bill-entry batch.</p>
+        <p class="lead">Self-measured on my daily <span class="nobr">bill-entry</span> batch.</p>
         <p class="status"><span class="chip chip--solid">In daily use at work</span> SaaS version built, not deployed.</p>
       </div>
       <figure class="figure cs-tldr__fig">
@@ -71,7 +71,7 @@
       </figure>
       <dl class="facts">
         <dt>Problem</dt><dd>Each bill was typed into QuickBooks, again into Buildium or RentVine, then matched to its PDF.</dd>
-        <dt>What I made</dt><dd>Automation that posts bills from Google Sheets, reads handwritten contractor receipts and builds move-out statements.</dd>
+        <dt>What I made</dt><dd>Automation that posts bills from Google Sheets, reads handwritten contractor receipts and builds <span class="nobr">move-out</span> statements.</dd>
         <dt>My part</dt><dd>Solo. The workflow, information architecture and checks are mine; AI coding tools did the typing.</dd>
       </dl>
       <nav class="onpage" aria-label="On this page">
@@ -102,7 +102,7 @@
     </section>
 
     <section id="flow" class="cs-section shell" aria-labelledby="flow-title">
-      <h2 id="flow-title">Before: every bill typed twice. After: one run per batch.</h2>
+      <h2 id="flow-title"><span class="h-line">Before: every bill typed twice.</span> <span class="h-line">After: one run per batch.</span></h2>
       <figure class="figure">
         <div class="lanes">
           <div class="lane">
@@ -188,9 +188,9 @@
       <details class="more">
         <summary>How it was built</summary>
         <ul>
-          <li>The idea came from the course Design with and for AI, taught by Associate Professor Samarth Reddy.</li>
+          <li>The idea came from the course Design with and for AI, taught by Associate Professor Samarth&nbsp;Reddy.</li>
           <li>Each bill gets a key from vendor, invoice number, property and amount; a repeat with the same key is skipped.</li>
-          <li>SaaS version (built, not deployed): Next.js 16, NestJS 11, Prisma, BullMQ workers, Neon Postgres and Upstash Redis.</li>
+          <li>SaaS version (built, not deployed): Next.js&nbsp;16, NestJS&nbsp;11, Prisma, BullMQ workers, Neon Postgres and Upstash Redis.</li>
         </ul>
       </details>
     </section>
