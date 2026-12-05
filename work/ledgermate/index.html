@@ -1,283 +1,208 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>LedgerMate · In-Depth Case Study | Devgghya Kulshrestha</title>
-  <meta name="description" content="How a product designer built a multi-ERP accounting automation platform to eliminate 5-hour daily invoice processing for US property portfolios.">
+  <title>LedgerMate case study | Devgghya Kulshrestha</title>
+  <meta name="description" content="Bill-entry automation I designed and built at my accounting job: about 5 hours a day down to 5 minutes (self-measured). In daily use at work; SaaS version built, not deployed.">
   <link rel="canonical" href="https://devgghya.github.io/work/ledgermate/">
-  <link rel="icon" href="../../assets/favicon.svg">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F2F5F1">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="LedgerMate · In-Depth Case Study | Devgghya Kulshrestha">
-  <meta property="og:description" content="How a product designer built a multi-ERP accounting automation platform to eliminate 5-hour daily invoice processing for US property portfolios.">
+  <meta property="og:site_name" content="Devgghya Kulshrestha Portfolio">
   <meta property="og:url" content="https://devgghya.github.io/work/ledgermate/">
-  <meta property="og:image" content="https://devgghya.github.io/assets/og_image.png">
+  <meta property="og:title" content="LedgerMate case study | Devgghya Kulshrestha">
+  <meta property="og:description" content="Bill-entry automation I designed and built at my accounting job: about 5 hours a day down to 5 minutes (self-measured). In daily use at work; SaaS version built, not deployed.">
+  <meta property="og:image" content="https://devgghya.github.io/assets/og_ledgermate.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="LedgerMate · In-Depth Case Study | Devgghya Kulshrestha">
-  <meta name="twitter:description" content="How a product designer built a multi-ERP accounting automation platform to eliminate 5-hour daily invoice processing for US property portfolios.">
-  <meta name="twitter:image" content="https://devgghya.github.io/assets/og_image.png">
-  <link rel="stylesheet" href="../../styles.css">
+  <meta name="twitter:title" content="LedgerMate case study | Devgghya Kulshrestha">
+  <meta name="twitter:description" content="Bill-entry automation I designed and built at my accounting job: about 5 hours a day down to 5 minutes (self-measured). In daily use at work; SaaS version built, not deployed.">
+  <meta name="twitter:image" content="https://devgghya.github.io/assets/og_ledgermate.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/site.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "TechArticle",
-    "headline": "LedgerMate · In-Depth Case Study | Devgghya Kulshrestha",
-    "description": "How a product designer built a multi-ERP accounting automation platform to eliminate 5-hour daily invoice processing for US property portfolios.",
-    "author": {
-      "@type": "Person",
-      "name": "Devgghya Kulshrestha",
-      "url": "https://devgghya.github.io"
-    }
+    "headline": "Daily bill entry at work: about 5 hours down to 5 minutes",
+    "description": "Bill-entry automation I designed and built at my accounting job: about 5 hours a day down to 5 minutes (self-measured). In daily use at work; SaaS version built, not deployed.",
+    "url": "https://devgghya.github.io/work/ledgermate/",
+    "image": "https://devgghya.github.io/assets/og_ledgermate.png",
+    "author": { "@type": "Person", "name": "Devgghya Kulshrestha", "url": "https://devgghya.github.io/" }
   }
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header shell">
-    <a class="monogram" href="../../" aria-label="Devgghya Kulshrestha, home">DK<span>.</span></a>
-    <nav aria-label="Primary navigation">
-      <a href="../../#work">← All work</a>
-      <a href="../../#resume">Resume</a>
-      <a href="../../#about">About</a>
-      <a href="../../#contact">Contact</a>
-    </nav>
-    <a class="header-link" href="https://www.linkedin.com/in/devgghya-kulshrestha-88909b314" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="wordmark" href="/"><span class="wm-full">Devgghya Kulshrestha</span><span class="wm-short" aria-hidden="true">DK</span></a>
+      <nav aria-label="Main">
+        <ul class="site-nav">
+          <li><a href="/#work" aria-current="true">Work</a></li>
+          <li><a href="/assets/Devgghya_Kulshrestha_Resume.pdf">Resume (PDF)</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main id="main" class="shell case-study-page">
-    <a class="back-link" href="../../#work">← All selected work</a>
-
-    <article class="case-study-content">
-<p class="cs-eyebrow">B2B FinTech · Operational Automation · Enterprise Accounting Systems</p>
-        <h1 class="cs-title">LedgerMate</h1>
-        <p class="cs-subtitle">Eliminating the 5-Hour Daily Bookkeeping Grind for US Property Management</p>
-
-        <div class="cs-meta-grid">
-          <div class="cs-meta-item"><span>Role</span><strong>Product Engineer &amp; Architect</strong></div>
-          <div class="cs-meta-item"><span>Platform</span><strong>Automation in daily use · SaaS in development</strong></div>
-          <div class="cs-meta-item"><span>Ecosystem</span><strong>QuickBooks · Buildium · RentVine</strong></div>
-          <div class="cs-meta-item"><span>Impact</span><strong>~98% time saved (self-measured)</strong></div>
-        </div>
-
-        <div class="cs-card">
-          <h2>Executive Summary</h2>
-          <p>In US property management, accounting teams lose thousands of billable hours every month to a mind-numbing bottleneck: manually copying contractor invoices, utility bills, and repair expenses from tracking spreadsheets into General Ledger accounting platforms (QuickBooks Online) and operational property ERPs (RentVine, Buildium).</p>
-          <p>While working 40 hours/week as a junior accountant at a firm managing residential and commercial US property portfolios, I experienced this daily friction firsthand. Rather than accepting 4–5 hours of daily copy-pasting as inevitable, I designed and engineered <strong>LedgerMate</strong>: a modular, multi-ERP automation platform and AI-powered document ingestion pipeline.</p>
-          <p><strong>The Core Breakthroughs:</strong></p>
-          <ol style="margin: 10px 0 0 18px; padding: 0; font-size: 14px; line-height: 1.6;">
-            <li><strong>Dual-ERP Sync:</strong> Google Sheets → QuickBooks Online + RentVine/Buildium in a single atomic pass with direct PDF evidence linking.</li>
-            <li><strong>Multimodal Handwritten OCR:</strong> AI vision pipeline parsing messy handwritten contractor/handyman receipts directly into structured accounting records.</li>
-            <li><strong>Tenant Move-Out Pack:</strong> 1-click automated assembly of move-out invoices, deposit deduction calculations, and utility prorations.</li>
-            <li><strong>Results:</strong> Compressed a 5-hour daily manual transcription grind into a 5-minute automated batch execution (<strong>98% operational time reduction</strong>, self-measured on the daily bill-entry batch) with every entry traceable to its source PDF.</li>
-          </ol>
-        </div>
-
-        <div class="cs-section">
-          <h2>1. The Origin: Learning the workflow from the inside</h2>
-          <p>Most FinTech designers design interfaces from secondary research or aesthetic Dribbble shots without ever touching a General Ledger or reconciling a bank feed.</p>
-          <p>With a 10+2 commerce foundation, I joined an accounting firm managing back-office books for US property portfolios. My daily reality was pure manual transcription for 40 hours a week: copying rows from Google Sheets, creating Bills in QuickBooks Online, assigning Chart of Accounts GL codes, posting duplicate charges into Buildium/RentVine, and hunting down PDF receipts across fragmented folders.</p>
-          <p><strong>The Friction Multiplier:</strong> A single misclassified GL code created tax headaches for property owners. Misplaced PDF receipts caused audit panic. And 4–5 hours of every single workday were lost to mechanical typing.</p>
-
-          <div class="lm-arch-grid" role="region" aria-label="LedgerMate system architecture and exception queue simulation">
-            <div class="lm-arch-panel">
-              <div class="lm-arch-head">
-                <span>Architecture 01 · Two-Phase Sync</span>
-                <strong>QBO × RentVine × Buildium</strong>
-              </div>
-              <div class="lm-arch-steps">
-                <div class="lm-arch-step">
-                  <span class="lm-arch-num">01</span>
-                  <div><strong>Google Sheets Template Ingestion</strong><span>Column mapping + composite hash idempotency check</span></div>
-                  <span class="lm-arch-tag">Validated</span>
-                </div>
-                <div class="lm-arch-step">
-                  <span class="lm-arch-num">02</span>
-                  <div><strong>Multimodal Receipt Extraction</strong><span>Parses vendor, labor/parts &amp; invoice total into JSON</span></div>
-                  <span class="lm-arch-tag">OCR Staged</span>
-                </div>
-                <div class="lm-arch-step">
-                  <span class="lm-arch-num">03</span>
-                  <div><strong>QuickBooks Online Bill Commit</strong><span>Creates GL bill, captures TxnId, attaches source PDF</span></div>
-                  <span class="lm-arch-tag is-ok">HTTP 201 ✓</span>
-                </div>
-                <div class="lm-arch-step">
-                  <span class="lm-arch-num">04</span>
-                  <div><strong>RentVine / Buildium Mirror Sync</strong><span>Posts cross-referenced unit charge &amp; marks row Done</span></div>
-                  <span class="lm-arch-tag is-ok">Atomic ✓</span>
-                </div>
-              </div>
-              <p class="lm-arch-foot">Strict two-phase commit ensures downstream unit charges only fire after QuickBooks confirms TxnId.</p>
-            </div>
-
-            <div class="lm-arch-panel">
-              <div class="lm-arch-head">
-                <span>Run #1042 · Exception Isolation</span>
-                <strong>Illustrative Sample Batch</strong>
-              </div>
-              <div class="lm-arch-steps">
-                <div class="lm-arch-step">
-                  <span class="lm-arch-num">74</span>
-                  <div><strong>Approved Vendor Bills Posted</strong><span>Direct binary PDFs attached; ledger balances verified</span></div>
-                  <span class="lm-arch-tag is-ok">Synced ✓</span>
-                </div>
-                <div class="lm-arch-step">
-                  <span class="lm-arch-num">01</span>
-                  <div><strong>Row #42 · Unmapped Contractor Alias</strong><span>Isolated cleanly in review queue; zero batch halt</span></div>
-                  <span class="lm-arch-tag is-warn">Review ⚠</span>
-                </div>
-                <div class="lm-arch-step">
-                  <span class="lm-arch-num">MO</span>
-                  <div><strong>Tenant Move-Out Doc Compiler</strong><span>Compiled inspection + utility proration statement</span></div>
-                  <span class="lm-arch-tag">PDF Export</span>
-                </div>
-                <div class="lm-arch-step">
-                  <span class="lm-arch-num">ID</span>
-                  <div><strong>Duplicate Protection Active</strong><span>Composite hash blocks repeat submissions per batch</span></div>
-                  <span class="lm-arch-tag is-ok">Idempotent</span>
-                </div>
-              </div>
-              <p class="lm-arch-foot">Stack in active development: Next.js 16, NestJS 11, Prisma ORM, BullMQ workers, Neon Postgres &amp; Upstash Redis.</p>
-            </div>
+  <main id="main">
+    <section id="summary" class="cs-tldr shell" aria-labelledby="cs-title">
+      <div class="cs-tldr__head">
+        <p class="cs-label">LedgerMate</p>
+        <h1 id="cs-title">Daily bill entry at work: about 5 hours down to 5 minutes</h1>
+        <p class="lead">Self-measured on my daily bill-entry batch.</p>
+        <p class="status"><span class="chip chip--solid">In daily use at work</span> SaaS version built, not deployed.</p>
+      </div>
+      <figure class="figure cs-tldr__fig">
+        <div class="frame">
+          <div class="bars" role="img" aria-label="Daily bill entry: by hand about 5 hours; with LedgerMate about 5 minutes; times self-measured">
+            <p class="bars__title">Daily bill entry</p>
+            <div><p class="bars__label"><span>By hand</span><span>about 5 hours</span></p><span class="bars__bar"></span></div>
+            <div><p class="bars__label"><span>With LedgerMate</span><span>about 5 minutes</span></p><span class="bars__bar bars__bar--lm"></span></div>
           </div>
         </div>
+        <figcaption>Diagram. Times are self-measured; no client data.</figcaption>
+      </figure>
+      <dl class="facts">
+        <dt>Problem</dt><dd>Each bill was typed into QuickBooks, again into Buildium or RentVine, then matched to its PDF.</dd>
+        <dt>What I made</dt><dd>Automation that posts bills from Google Sheets, reads handwritten contractor receipts and builds move-out statements.</dd>
+        <dt>My part</dt><dd>Solo. The workflow, information architecture and checks are mine; AI coding tools did the typing.</dd>
+      </dl>
+      <nav class="onpage" aria-label="On this page">
+        <p class="onpage__label">On this page</p>
+        <ul>
+          <li><a href="#review">When a row fails</a></li>
+          <li><a href="#flow">Before and after</a></li>
+          <li><a href="#jobs">Three jobs</a></li>
+          <li><a href="#decisions">Decisions</a></li>
+          <li><a href="#limits">Limits</a></li>
+        </ul>
+      </nav>
+    </section>
 
-        <div class="cs-section">
-          <h2>2. The Turning Point: "Design with and for AI"</h2>
-          <p>While studying User Experience Design at Graphic Era University, I took <em>Design with and for AI</em> taught by <strong>Associate Professor Samarth Reddy</strong>. The core realization: <em>Design is not just visual styling—it is system architecture. A designer who understands information models can use modern AI code synthesis to engineer working software.</em></p>
-          <p>Armed with deep domain knowledge of property bookkeeping and powered by VS Code and GitHub Copilot, I began engineering LedgerMate to solve my own daily professional agony.</p>
+    <section id="review" class="cs-section shell" aria-labelledby="review-title">
+      <h2 id="review-title">When a row fails, a person decides and the rest still post</h2>
+      <figure class="figure">
+        <div class="frame run">
+          <p class="run__title">Sample run</p>
+          <ul class="run__list">
+            <li><span class="sq sq--fill" aria-hidden="true"></span>38 bills posted</li>
+            <li><span class="sq" aria-hidden="true"></span>1 waiting for review<span class="run__sub">Row 42: vendor name not recognised</span></li>
+          </ul>
         </div>
+        <figcaption>Illustrative run, sample data</figcaption>
+      </figure>
+      <p>A missing unit number or an unrecognised vendor sends that row to a review queue with its reason, while the rest of the batch keeps posting. A person fixes the queued row by hand.</p>
+    </section>
 
-        <div class="cs-section">
-          <h2>3. Core Engineering &amp; The Three Automation Pipelines</h2>
-          
-          <div class="cs-flow-box">
-            <h3>1. Bi-Directional Multi-ERP Sync &amp; Direct Evidence Linking</h3>
-            <p>Reads unbilled rows from Google Sheets, validates schemas, creates bills in QuickBooks Online (corporate GL), posts unit charges in Buildium/RentVine, embeds PDF proofs directly via binary API endpoints (no Google Drive links), and writes back the generated transaction IDs with a 'Done' flag.</p>
+    <section id="flow" class="cs-section shell" aria-labelledby="flow-title">
+      <h2 id="flow-title">Before: every bill typed twice. After: one run per batch.</h2>
+      <figure class="figure">
+        <div class="lanes">
+          <div class="lane">
+            <p class="lane__label">By hand, for every bill</p>
+            <ol class="lane__steps">
+              <li>Type into QuickBooks</li>
+              <li>Type into Buildium or RentVine</li>
+              <li>Find and attach the PDF</li>
+            </ol>
+            <p class="lane__repeat">Repeat for each bill</p>
           </div>
-
-          <div class="cs-flow-box">
-            <h3>2. Multimodal Vision OCR for Handwritten Contractor Invoices</h3>
-            <p>Local plumbers, lawn care teams, and handymen frequently submit handwritten carbon paper receipts with scribbled line items. LedgerMate integrates a multimodal vision extraction pipeline that parses handwritten notes, separates labor from parts, extracts totals, and stages structured JSON directly into Buildium.</p>
-          </div>
-
-          <div class="cs-flow-box">
-            <h3>3. Automated Tenant Move-Out (MO) Document Assembly</h3>
-            <p>When a tenant vacates, property managers face strict statutory deadlines to return security deposits. LedgerMate synthesizes move-out inspection checklists, outstanding utility ledgers, and repair deductions to compile a standardized, audit-ready Move-Out Statement and reconciliation letter in under 30 seconds.</p>
-          </div>
-        </div>
-
-        <div class="cs-section">
-          <h2>4. Reliability &amp; Security</h2>
-          <p><strong>Atomic Batching &amp; Exception Queues:</strong> If 1 bill out of 75 fails (e.g. an unmapped vendor name or missing unit number), LedgerMate isolates the exception into an interactive review queue while successfully processing the other 74 rows without crashing the batch.</p>
-          <p><strong>Idempotency Safeguards:</strong> Unique composite hashing (Vendor + Invoice# + Property ID + Amount) mathematically prevents duplicate bills even if a user triggers sync multiple times.</p>
-          <p><strong>Licensing layer (SaaS build, not yet deployed):</strong> a client portal with usage metrics, token encryption and an admin license switch.</p>
-        </div>
-
-        <div class="cs-section">
-          <h2>5. Quantifiable Business Impact &amp; ROI</h2>
-          <div class="cs-stats-grid">
-            <div class="cs-stat-box"><strong>98%</strong><span>Time saved (daily batch)</span></div>
-            <div class="cs-stat-box"><strong>5h → 5m</strong><span>Daily bill-entry batch</span></div>
-            <div class="cs-stat-box"><strong>100%</strong><span>Direct PDF proof linked</span></div>
-            <div class="cs-stat-box"><strong>~100 hrs</strong><span>Estimated monthly time saved</span></div>
-          </div>
-
-          <p style="font-size:15px;line-height:1.6;color:#333;border-left:3px solid var(--ink);padding-left:16px;margin:20px 0;">
-            I hadn't joined the firm just to do data entry; I joined to dissect the mechanical reality of financial systems from the inside. Once I built the system, I understood the leverage of software automation.
-          </p>
-        </div>
-
-        <div class="cs-section">
-          <h2>6. Where it goes next</h2>
-          <p>The connectors are modular, so each integration can be adapted to other property-management workflows. A licensing layer (usage metrics, token encryption, an admin license switch) supports a SaaS model.</p>
-        </div>
-
-        <div class="cs-section">
-          <h2>7. Decisions &amp; trade-offs</h2>
-          <div class="cs-qa">
-            <strong>Q1: Why not simply use off-the-shelf tools like Zapier or Make.com?</strong>
-            <p>Off-the-shelf iPaaS platforms are brittle for dual-ERP property accounting. Zapier charges steep fees at high transaction volume, lacks atomic batch rollback, and cannot handle complex hierarchical mappings (matching a contractor invoice to a specific property and unit in Buildium while simultaneously debiting the correct GL Chart of Accounts in QuickBooks Online). Furthermore, Zapier cannot handle multimodal handwritten invoice parsing or automated Move-Out PDF document compilation out of the box.</p>
-          </div>
-          <div class="cs-qa">
-            <strong>Q2: How did you ensure data integrity between QuickBooks and Buildium?</strong>
-            <p>LedgerMate enforces a strict two-phase commit pattern. The payload is validated, posted to QuickBooks Online to capture the generated TxnId, and only upon an HTTP 200/201 response is the unit charge posted to Buildium/RentVine, cross-referencing both IDs before marking the spreadsheet row as Done. If any endpoint fails, the transaction is flagged in the exception queue for manual resolution rather than corrupting the ledger.</p>
-          </div>
-          <div class="cs-qa">
-            <strong>How was this built without a CS background?</strong>
-            <p>Domain knowledge let me specify the exact system logic (debits, credits, vendor terms, property operations) and review AI-generated code against it. AI coding tools did the typing; the information architecture and the checks were mine.</p>
+          <div class="lane">
+            <p class="lane__label">With LedgerMate, once per batch</p>
+            <ol class="lane__steps">
+              <li>Read new rows</li>
+              <li>Post to QuickBooks, PDF attached</li>
+              <li>Then post the property charge</li>
+              <li>Send problems to review</li>
+            </ol>
           </div>
         </div>
-    </article>
+        <figcaption>Diagram. One wrong GL code can mean tax problems for a property owner.</figcaption>
+      </figure>
+    </section>
 
-    <div class="cs-pagination">
-      <a href="../../#work" class="button button-secondary">← Back to selected work</a>
-      <a href="../sbi-mindful-pocket/" class="button button-primary">Next project: SBI Mindful Pocket →</a>
-    </div>
+    <section id="jobs" class="cs-section shell" aria-labelledby="jobs-title">
+      <h2 id="jobs-title">Three jobs: bills, receipts and move-outs</h2>
+      <figure class="figure">
+        <ul class="jobs">
+          <li>
+            <h3>Bills</h3>
+            <p>Sheet rows in; bills and property charges out, with IDs written back to the sheet.</p>
+            <div class="io"><div class="io__box">Sample Plumbing&nbsp;Co.</div><span class="arrow" aria-hidden="true"></span><div class="io__box">$420.00</div></div>
+          </li>
+          <li>
+            <h3>Receipts</h3>
+            <p>A handwritten contractor receipt in; vendor, labour, parts and total out.</p>
+            <div class="io"><div class="io__box io__box--drawn">Receipt</div><span class="arrow" aria-hidden="true"></span><div class="io__box">Labour $120<br>Parts $45<br>Total $165</div></div>
+          </li>
+          <li>
+            <h3>Move-outs</h3>
+            <p>Inspection checklist, utility balances and repair deductions in; one move-out statement out.</p>
+            <div class="io"><div class="io__box">Checklist</div><span class="arrow" aria-hidden="true"></span><div class="io__box">Deposit<br>Deductions<br>Balance</div></div>
+          </li>
+        </ul>
+        <figcaption>Synthetic examples. No client data.</figcaption>
+      </figure>
+    </section>
+
+    <section id="decisions" class="cs-section shell" aria-labelledby="decisions-title">
+      <h2 id="decisions-title">Two decisions and why</h2>
+      <div class="decisions">
+        <div>
+          <h3>QuickBooks first</h3>
+          <p>The accounting record comes first: a property charge posts only after QuickBooks confirms the bill. If either step fails, the row goes to review.</p>
+        </div>
+        <div>
+          <h3>Build it myself</h3>
+          <p>The job needed unit-level mapping, per-row failure handling, receipt reading, move-out statements and a PDF on every bill, in one flow I could check.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="limits" class="cs-section shell" aria-labelledby="limits-title">
+      <h2 id="limits-title">What is not proven, and what is real</h2>
+      <div class="limits">
+        <div>
+          <h3>Not proven</h3>
+          <ul>
+            <li>About 100 hours a month saved is an estimate.</li>
+            <li>The SaaS is not deployed, so it has no customers yet.</li>
+            <li>Next to measure: how many rows go to review, and why.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Real</h3>
+          <ul>
+            <li>In daily use at my workplace.</li>
+            <li>SaaS version built, with a client portal and licensing.</li>
+          </ul>
+        </div>
+      </div>
+      <details class="more">
+        <summary>How it was built</summary>
+        <ul>
+          <li>The idea came from the course Design with and for AI, taught by Associate Professor Samarth Reddy.</li>
+          <li>Each bill gets a key from vendor, invoice number, property and amount; a repeat with the same key is skipped.</li>
+          <li>SaaS version (built, not deployed): Next.js 16, NestJS 11, Prisma, BullMQ workers, Neon Postgres and Upstash Redis.</li>
+        </ul>
+      </details>
+    </section>
+
+    <nav class="pager shell" aria-label="Next case study">
+      <a class="btn btn--primary" href="/work/sbi-mindful-pocket/">Next case study: SBI Mindful Pocket</a>
+      <a href="/#work">All work</a>
+    </nav>
   </main>
 
-  <footer class="site-footer shell">
-    <div>
-      <span class="monogram">DK<span>.</span></span>
-      <p>Devgghya Kulshrestha<br>Product designer · FinTech &amp; automation<br><a href="mailto:devgghyakulshrestha27@gmail.com" class="footer-email">devgghyakulshrestha27@gmail.com</a></p>
-    </div>
-    <p>Designed with intent.<br>Built to be used.</p>
-    <p>Dehradun, India<br>© 2026</p>
+  <footer class="site-footer">
+    <div class="shell"><p>© 2026 Devgghya Kulshrestha, Dehradun, India</p></div>
   </footer>
-
-  <!-- Full-Resolution Image Lightbox -->
-  <div id="cs-lightbox" class="lightbox-modal" onclick="closeLightbox(event)" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Full-resolution image preview">
-    <button type="button" class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close image zoom">✕ Close</button>
-    <img id="lightbox-img" alt="Full resolution preview">
-    <p id="lightbox-caption" class="lightbox-caption"></p>
-  </div>
-
-  <script>
-    let lastFocusedBeforeLightbox = null;
-    function openLightbox(src, caption) {
-      const lb = document.getElementById('cs-lightbox');
-      const img = document.getElementById('lightbox-img');
-      const cap = document.getElementById('lightbox-caption');
-      if (!lb || !img) return;
-      lastFocusedBeforeLightbox = document.activeElement;
-      img.src = src;
-      cap.textContent = caption || '';
-      lb.classList.add('is-active');
-      lb.setAttribute('aria-hidden', 'false');
-      document.body.classList.add('modal-open');
-      lb.querySelector('.lightbox-close')?.focus();
-    }
-    function closeLightbox(e) {
-      if (e && e.target && e.target.id === 'lightbox-img') return;
-      const lb = document.getElementById('cs-lightbox');
-      const img = document.getElementById('lightbox-img');
-      if (!lb || !lb.classList.contains('is-active')) return;
-      lb.classList.remove('is-active');
-      lb.setAttribute('aria-hidden', 'true');
-      document.body.classList.remove('modal-open');
-      if (img) img.removeAttribute('src');
-      if (lastFocusedBeforeLightbox && typeof lastFocusedBeforeLightbox.focus === 'function') {
-        lastFocusedBeforeLightbox.focus();
-      }
-    }
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeLightbox();
-    });
-    document.querySelectorAll('.cs-figure img, .cs-screens-grid img, .zoomable-img').forEach(img => {
-      const trigger = () => {
-        const figcaption = img.closest('figure')?.querySelector('figcaption')?.textContent 
-          || img.parentElement?.querySelector('span')?.textContent 
-          || img.alt;
-        openLightbox(img.src, figcaption);
-      };
-      img.addEventListener('click', trigger);
-      img.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          trigger();
-        }
-      });
-    });
-  </script>
 </body>
 </html>
