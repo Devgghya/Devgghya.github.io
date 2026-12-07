@@ -134,3 +134,18 @@ ul.notproven{display:grid;gap:12px;max-width:66ch;padding-left:1.2em;list-style:
 .more th+th,.more td+td{padding-right:0;text-align:right}
 .mark{display:flex;align-items:center;gap:16px}
 .mark img{flex:none}
+/* Process: pencil -> greyscale -> final */
+.evolution__pair--3{grid-template-columns:repeat(3,minmax(0,240px))}
+.zoom.zoom--paper{display:block;aspect-ratio:393/852;background:#fff}
+.zoom--paper img{width:100%;height:100%;object-fit:contain;object-position:50% 50%}
+.evolution .zoom--paper img{object-fit:contain;object-position:50% 50%}
+/* ₹10 pilot */
+.pilot-intro{max-width:66ch;margin-bottom:24px;color:var(--text-body)}
+.split{display:flex;max-width:640px;margin:32px 0 20px;font-size:var(--fs-label);font-weight:600;line-height:1.3}
+.split span{flex:var(--n) 1 0;min-width:4.5em;padding:12px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.split__up{background:var(--teal);color:#fff}
+.split__same{background:var(--surface-2);color:var(--text)}
+.split__down{background:var(--saffron-text);color:#fff}
+ul.pilot-points{display:grid;gap:12px;max-width:66ch;padding-left:1.2em;list-style:disc;color:var(--text-body)}
+.pilot-points strong{color:var(--text)}
+.pilot-decision{max-width:66ch;margin:24px 0 12px;padding:16px 20px;background:var(--saffron-tint);border-left:3px solid var(--saffron);color:var(--text)}
