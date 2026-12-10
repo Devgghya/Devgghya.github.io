@@ -78,6 +78,7 @@
       <nav class="onpage" aria-label="On this page">
         <p class="onpage__label">On this page</p>
         <ul>
+          <li><a href="#film">Film</a></li>
           <li><a href="#review">When a row fails</a></li>
           <li><a href="#flow">Before and after</a></li>
           <li><a href="#jobs">Three jobs</a></li>
@@ -85,6 +86,28 @@
           <li><a href="#limits">Limits</a></li>
         </ul>
       </nav>
+    </section>
+
+    <section id="film" class="cs-section shell" aria-labelledby="film-title">
+      <h2 id="film-title">The project in 44 seconds</h2>
+      <figure class="figure film">
+        <video class="film__video" controls playsinline preload="none" width="1280" height="720" poster="/assets/films/ledgermate-film-poster.webp" aria-describedby="film-desc">
+          <source src="/assets/films/ledgermate-film-16x9.mp4" type="video/mp4">
+          <a href="/assets/films/ledgermate-film-16x9.mp4">Download the film (MP4)</a>
+        </video>
+        <figcaption>Motion film, 44&nbsp;s, made in Remotion with original synthesised music. Every word is on screen, so it works muted. <a href="/assets/films/ledgermate-film-9x16.mp4">Vertical (9:16) version</a></figcaption>
+      </figure>
+      <details class="film__desc" id="film-desc">
+        <summary>What the film shows</summary>
+        <ol>
+          <li>Every bill was typed twice: into QuickBooks, then into Buildium or RentVine, then matched to its PDF. About 5&nbsp;hours a day.</li>
+          <li>Daily bill entry went from about 5&nbsp;hours to about 5&nbsp;minutes (self-measured).</li>
+          <li>One run per batch: read new rows, post to QuickBooks with the PDF attached, then the property charge, and send problems to review. Sample run: 38 posted, 1 waiting for review (row 42: vendor name not recognised).</li>
+          <li>A tour of the clickable demo on fictional data: clients, runs, run detail and draft review.</li>
+          <li>Three jobs: bills, handwritten receipts and move-out statements. Synthetic examples.</li>
+          <li>What is real (used daily until March 2026; SaaS version built) and what is not proven (the 100-hours-a-month estimate; no customers yet).</li>
+        </ol>
+      </details>
     </section>
 
     <section id="review" class="cs-section shell" aria-labelledby="review-title">

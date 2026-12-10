@@ -293,3 +293,11 @@ dialog.lightbox::backdrop{background:var(--text);opacity:.82}
   a[href]:not([href^="#"]):not(.zoom):not(.site-header a)::after{content:" (" attr(href) ")";font-weight:400;overflow-wrap:anywhere}
   .more::details-content{content-visibility:visible}
 }
+/* project films */
+.film{max-width:960px;margin-top:16px}
+.film--reel{margin-top:24px}
+.film__video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#111;border:1px solid var(--line)}
+.film>figcaption a,.film__desc summary{font-weight:600}
+.film__desc{max-width:66ch;margin-top:8px;font-size:var(--fs-small);line-height:1.5}
+.film__desc summary{display:flex;align-items:center;min-height:44px;cursor:pointer}
+.film__desc ol{display:grid;gap:6px;padding-left:20px}
