@@ -1,21 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://devgghya.github.io/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://devgghya.github.io/work/ledgermate/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://devgghya.github.io/assets/plantify_lab_storefront.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://devgghya.github.io/assets/films/more-work-reel-poster.webp</video:thumbnail_loc>
+      <video:title>More work reel: Plantify Lab, Finloby study, Dubai Debt Solutions, Mind Palace XR</video:title>
+      <video:description>A 36-second reel of four smaller projects by Devgghya Kulshrestha, each with its status and his part.</video:description>
+      <video:content_loc>https://devgghya.github.io/assets/films/more-work-reel-16x9.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+      <video:publication_date>2026-12-11T03:46:31+05:30</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://devgghya.github.io/assets/films/plantify-film-poster.webp</video:thumbnail_loc>
+      <video:title>Plantify Lab: a wholesale storefront that ends in a WhatsApp chat</video:title>
+      <video:description>Design case film: the brief, browsing, the crate-to-WhatsApp ordering flow and care guides. Client project; final sign-off pending.</video:description>
+      <video:content_loc>https://devgghya.github.io/assets/films/plantify-film-4x3.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-12-11T03:58:00+05:30</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://devgghya.github.io/assets/films/finloby-study-film-poster.webp</video:thumbnail_loc>
+      <video:title>Finloby, an unofficial redesign study: a debt site that shows its working</video:title>
+      <video:description>Design film of an unofficial redesign study, not affiliated with Finloby: calculator first, with the working shown. Illustrative figures; not financial advice.</video:description>
+      <video:content_loc>https://devgghya.github.io/assets/films/finloby-study-film-4x3.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-12-11T04:11:55+05:30</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://devgghya.github.io/work/sbi-mindful-pocket/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://devgghya.github.io/assets/og_sbi.png</image:loc></image:image>
+    <image:image><image:loc>https://devgghya.github.io/assets/sbi_screens/05-checkpoint.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://devgghya.github.io/assets/films/sbi-film-poster.webp</video:thumbnail_loc>
+      <video:title>SBI Mindful Pocket in 44 seconds</video:title>
+      <video:description>Motion film of the academic concept: the survey, the idea, the six-step loop on the Figma prototype and the design system. SBI is not involved.</video:description>
+      <video:content_loc>https://devgghya.github.io/assets/films/sbi-film-16x9.mp4</video:content_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2026-12-11T03:46:31+05:30</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://devgghya.github.io/work/ledgermate/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://devgghya.github.io/assets/og_ledgermate.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://devgghya.github.io/assets/films/ledgermate-film-poster.webp</video:thumbnail_loc>
+      <video:title>LedgerMate in 44 seconds</video:title>
+      <video:description>Motion film: bills typed twice, one run per batch with a review queue, a tour of the clickable demo on fictional data, and what is not proven.</video:description>
+      <video:content_loc>https://devgghya.github.io/assets/films/ledgermate-film-16x9.mp4</video:content_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2026-12-11T03:46:31+05:30</video:publication_date>
+    </video:video>
   </url>
 </urlset>
